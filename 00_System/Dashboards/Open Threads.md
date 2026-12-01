@@ -10,9 +10,9 @@ Undecided lore and loose ends. Check items off as they get settled, and move the
 - [x] **Session 55, Wayne's kickoff.** Malcanthet's dialogue that sets him toward becoming a fully realized Hollow Vessel, and the full memory of the bottom of his Void Trial: finding the first half of [[The Soul Armor]] and learning he is the Kyn'Ruthar.
 - [ ] [[The Soul Sanctum]]: Wayne's next destination after the Reliquary. Its interior, what remains inside, and whether its hollowers still labor there.
 
-- [ ] The light inside the armor at the bottom of the Rikk Borgar (Session 55): the first half of the Soul Armor, the Vessel's spark, or both?
-- [ ] Aalyn's shattered golden bowstring (Session 55): what replaces his pact weapon?
-- [ ] What spell Aalyn (or Alaric) remembered for talking to someone far away, and asking Luna about the thread (Session 55).
+- [x] The light inside the armor at the bottom of the Rikk Borgar (Session 55) was the first half of the Soul Armor. It's inside Wayne.
+- [ ] Aalyn's shattered golden bowstring (Session 55): he carries the fragments, useless for now. Can it be restored, or what replaces it?
+- [ ] Aalyn's *Sending* to Luna about Lolth's thread (Session 55).
 - [ ] Malcanthet's "welcoming party when the five of us arrive" (Session 55).
 
 ## Cosmology and History
@@ -30,7 +30,7 @@ Undecided lore and loose ends. Check items off as they get settled, and move the
 - [x] Why Bogtrotter is unbranded: three natural 20s in a row at the ritual.
 - [ ] Each branded party member's personal way to break their [[Abyssal Brands|Abyssal Brand]]. Wayne's is [[The Soul Armor]].
 - [x] Where the Soul Armor is. Two halves, like the Kingsoul: the first at the bottom of [[The Rikk Borgar]], the second found by walking the Tyrn'Haka.
-- [ ] Whether Wayne carried the first half of the Soul Armor out of the Rikk Borgar, and where the Tyrn'Haka ends.
+- [ ] Where the Tyrn'Haka ends. (The first half of the Soul Armor went into Wayne at the bottom of the Rikk Borgar, Session 55.)
 - [ ] **Feat of the Hollow Vessel** for Wayne: an ability befitting the Vessel and the Void Heart, like Shade Step. Design in a separate chat.
 - [ ] **Void-touched feat** for Wayne and Thimble: a small permanent buff and a small permanent drawback.
 - [ ] Whether Wayne's resistance to the Stilling (Session 54) becomes a trait, and what his ebony stone means.

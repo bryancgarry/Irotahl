@@ -39,7 +39,7 @@ tags:
 
 **The DM's recap** *(differs slightly from the Session 54 note)*
 - Bog's breath weapon was amplified, about an extra 4d10, and Bog doesn't know why.
-- Wayne failed all three Stilling saves, the third on a natural 1, and **turned that natural 1 into a natural 20 with his luck point**. "He bent the laws of causality to fit the narrative he wished to tell."
+- Wayne failed all three Stilling saves, the third on a natural 1, and **turned that natural 1 into a natural 20 with his luck point**. "He bent the laws of causality to fit the narrative he wished to tell." *(Confirmed: the luck point reroll was a natural 20. The Session 54 note is corrected.)*
 
 **The stillness**
 - Malcanthet appeared over Wayne's shoulder: "Oh, how perfect you are." Time stopped. Everyone was frozen in place and made to watch.
@@ -56,7 +56,7 @@ tags:
 - Standing on the runes did nothing but surge energy through him (Con save failed). The Endless Climb means action, not standing still. He jumped (Athletics 9) and sank to the ankle before being pushed back out: the slab isn't solid if he's moving fast enough.
 - He climbed a spine of vertebrae jutting from the slab, about 75 ft up, and swan-dove. Failed Acrobatics: he slipped, bonked his knee and flipped, but landed in the rune circle anyway. He tunneled through the stone like jelly, in a shower of runic sparks, and came out into **a chamber beneath the Rikk Borgar**.
 - **Ley lines** funnel around that chamber and bloom out, lighting it. Below: **an expansive stone battlefield of petrified giant warriors and demons**, the jotun of old. Demons gnawing at giants, a giant's severed hand with its blood fountain frozen in stone.
-- **A different voice:** "There it is. Take it." At the center of the battlefield, **a small flickering light inside a set of armor**. Wayne failed his Investigation checks, so he doesn't know what it is.
+- **A different voice:** "There it is. Take it." At the center of the battlefield, **a small flickering light inside a set of armor**. Wayne failed his Investigation checks, so he doesn't know what it is. *(DM: it was the first half of [[The Soul Armor]].)*
 - He reached for the light. Before he touched it, energy swirled and coalesced, **the armor flickered into dust, and a force took host in his body**. He blacked out.
 
 **Malcanthet and Wayne**
@@ -109,7 +109,7 @@ tags:
 - **Thimble's Tome:** Investigation with advantage. Pages have shifted and words and symbols have changed since meeting Malcanthet. Nothing on a web or weave, since that's not her domain.
 - **Aalyn told the party** Lolth threatened him and wants her thread or weave. Alaric's History 15: a weave suggests arcane power tied to Lolth.
 - Aalyn's partial confession: he was in a really bad spot in life, heard a voice in the woods offering help, and said yes. Back then he didn't care if he died. "Now I kind of want to live, like really bad."
-- He'd like to ask Luna about the thread. Someone also mentioned remembering a spell from growing up for talking to someone far away, to use once they're settled.
+- He'd like to ask Luna about the thread. He remembered a spell from growing up for talking to someone far away (*Sending*), to use once they're settled.
 - Wayne put Alaric's hand on his chest: a heartbeat. "I'm going to fill myself up to be a full vessel." Alaric: "Why are these the beings you put your trust in?" Wayne: "To be honest, I kind of put my trust in Thimble." Thimble: "If we want to take over the world, we want to take over the world."
 - Bog doesn't remember the Godhand, Tiberius, or any of it. "What the hell's a demon?" He wants beer.
 
@@ -124,15 +124,15 @@ tags:
 > [!secret] New lore improvised at the table
 > revealed:: true
 > - The bottom of the Rikk Borgar has a **rune slab like a felled tree trunk**, with bones for roots. Moving fast enough, a candidate passes through it into a **ley-lit chamber below**: a petrified battlefield of giants and demons.
-> - At its center, a light inside a set of armor. The armor turned to dust and the energy went into young Wayne.
+> - At its center, a light inside a set of armor: **the first half of the Soul Armor**. The armor turned to dust and the energy went into young Wayne.
 > - Malcanthet's line "you have made your way here without even my instruction" suggests his trial path wasn't her doing.
 > - **Malcanthet implanted the Void Heart by cutting off her own hand inside Wayne's chest.** He has a calcified, beating heart.
 > - Lolth said she found Aalyn **dangling from a noose in the woods**, and that he has locked the memory away.
 > - The Reliquary's collapse matched the Godspire's.
 
 > [!warning] Changes that affect Session 56
-> - **Wayne accepted.** The Void Heart is in his chest. [[Become the Hollow Vessel]] has begun. Hollowing 0 *(confirm)*. He no longer has the sprout.
-> - **Aalyn's golden bowstring rapier was shattered** by Lolth. The DM said the item is "essentially rendered unusable."
+> - **Wayne accepted.** The Void Heart is in his chest. [[Become the Hollow Vessel]] has begun. Hollowing 0. He no longer has the sprout.
+> - **Aalyn's golden bowstring rapier was shattered** by Lolth. He still carries the fragments, but the weapon is useless for now.
 > - **King Atul survived** and is with Vistro, then rejoins the party. The Mind Medallion's charge question still stands.
 > - The Collapse stages, the Lilac Hollow, the Offering Hall, and the Reliquary's other loot are gone.
 > - Vashara didn't appear.
@@ -1161,12 +1161,12 @@ Each homebrew item has its own note in `03_Lore & Mechanics/Homebrew`:
 - [ ] Vault rolls and who got what
 - [ ] Whether the hearth-room circle was copied
 
-- [x] Wayne's answer: **accepted.** Malcanthet implanted the Void Heart. Hollowing *(confirm, presumably 0)*.
+- [x] Wayne's answer: **accepted.** Malcanthet implanted the Void Heart. Hollowing 0.
 - [x] Lolth and Aalyn played: bowstring shattered, the noose revealed, the spindle task restated.
 - [x] Atul survived and rode out with the party; he's talking with Vistro, then rejoins.
 - [x] Vistro's reward: 27,000 salamander rupees each, and the welcome as champions.
 - [ ] The Collapse stages, the Offering Hall grabs, and the fire sage at the doors: not run. The Reliquary is gone.
-- [ ] The light in the armor at the bottom of the Rikk Borgar: confirm it is the first half of [[The Soul Armor]] (or the Vessel's spark).
-- [ ] Aalyn's golden bowstring rapier: destroyed, or only its properties lost?
+- [x] The light in the armor at the bottom of the Rikk Borgar was the first half of [[The Soul Armor]].
+- [x] Aalyn's golden bowstring rapier: he carries the fragments; the weapon is useless for now.
 - [ ] Vistro's boon (from the plan), if any beyond the rupees.
 - [ ] The lava floor (sections 5 to 11) carries over to Session 56.

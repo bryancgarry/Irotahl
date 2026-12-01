@@ -26,7 +26,8 @@ tags: [item, artifact]
 > - Combined, the halves become the Soul Armor.
 
 > [!info] DM Note
-> Open: whether Wayne carried the first half out of the Rikk Borgar or left it below, and where the Tyrn'Haka ends. An earlier version placed the armor atop [[Silath Shal]]; that is no longer settled.
+> **Played (Session 55):** the first half was a light inside a set of armor at the center of the buried battlefield. The armor turned to dust and the energy went into young Wayne. He carries it inside him.
+> Open: where the Tyrn'Haka ends. An earlier version placed the armor atop [[Silath Shal]]; that is no longer settled.
 
 ## D&D Beyond Text
 To be written.

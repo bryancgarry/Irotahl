@@ -73,7 +73,7 @@ tags:
 
 **The final stand (in place of Phase 2)**
 - With all three faces broken, the domain cracked and something roared out of the void itself. The Remnant drove its sword into the void and the Stilling spread. Three saves, and passing any one is enough: Con 13, Str 15, Wis 17.
-- Everyone but Wayne passed the first. Wayne failed Strength, rolled a natural 1 on Wisdom, used his last luck point, and rolled **another natural 1**.
+- Everyone but Wayne passed the first. Wayne failed Strength, rolled a natural 1 on Wisdom, used his last luck point, and the reroll came up a **natural 20** *(confirmed in Session 55)*.
 - The DM played the natural 1 as a turning point. Wayne began to petrify a second time, with no mentor there to save him.
 
 **Jack's memory (in place of the section 4 version)**

@@ -163,7 +163,7 @@ tags: [pc]
 > revealed:: false
 > The "golden bowstring" that blazed in the void is *Lolth's Bowstring*, his Hexblade pact weapon: a gold-plated rapier with a white hilt, empowered by his contract with Lolth, with more abilities that wake as the bond deepens. When he defied her, it was her own weapon that burned brightest.
 > **Open:** whether that was Lolth's power answering him, Sumina reaching through the pact, or the thread straining.
-> **Session 55:** Lolth shattered it in her hand. The DM: "essentially rendered unusable."
+> **Session 55:** Lolth shattered it in her hand. He carries the fragments; the weapon is useless for now.
 
 > [!secret] Lolth's reaction
 > revealed:: false
@@ -214,7 +214,7 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
 ## Notable Items
 **Attuned (3/3):** Stormsong, Winged Boots, Papa Glabb's Harp.
 
-- **Lolth's Bowstring, +1.** Pact weapon (rapier), gold-plated with a white hilt. Bound to his contract with Lolth, and gains abilities as the bond grows. 1 charge per long rest: *Orchestral Roar*. Adds +1 to every die of his healing spells.
+- **Lolth's Bowstring, +1 (shattered).** *Session 55: Lolth broke it in her hand. He still carries the fragments, but it is useless for now.* Pact weapon (rapier), gold-plated with a white hilt. Bound to his contract with Lolth, and gains abilities as the bond grows. 1 charge per long rest: *Orchestral Roar*. Adds +1 to every die of his healing spells.
 - **Stormsong.** Rare, attuned. A +2 silvered weapon he crafted: +10 ft speed, *Silver Static* (deals lightning instead of slashing on a melee hit), *Storm Slash* (a ranged thunderous attack), and *Gust of Wind* once per day.
 - **Winged Boots.** Uncommon, attuned. Rosalie's [[Oakhollow]] family heirloom, customized to match his outfit.
 - **Papa Glabb's Harp.** Uncommon, attuned (Session 53). Restored by Archivist Willamir of [[The Holy Chain Knights|the Holy Silver Chain Knights]]. Casts *Protection from Evil and Good* once per day.
@@ -344,11 +344,11 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - Leveled to 8: Font of Inspiration and third-level bard spells.
 - **Session 55, A Visit from The Abyss.**
   - Frozen in Malcanthet's stillness, his brand searing. Then snow, and **Lolth** with a hand around his throat and two extra eyes: "I am not as nice as my sister."
-  - Grinned at her. She **shattered his golden bowstring rapier** in her hand.
+  - Grinned at her. She **shattered his golden bowstring rapier** in her hand. He keeps the fragments; the weapon is useless for now.
   - Asked why she chose him. **"This pathetic thing I found dangling from a noose in the woods... Locked away from the memory."** She'll never let him find Sumina if he breaks their contract.
   - Promised to find her spindle. She held up the offering he once left on her statue: "I am always listening."
   - Flew on his winged boots in the escape, pushing debris away from the others. Lost the Lilac Hollow's flowers.
-  - Told the party about the thread, and part of the truth: a bad time, a voice in the woods, a yes. "Now I kind of want to live, like really bad." Wants to ask Luna.
+  - Told the party about the thread, and part of the truth: a bad time, a voice in the woods, a yes. "Now I kind of want to live, like really bad." Wants to ask Luna, using a *Sending* spell he remembers from growing up.
   - 27,000 salamander rupees. A river dog gave him the worst IBS in the land (6 damage).
 
 > [!info] DM Note
