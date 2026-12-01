@@ -20,3 +20,4 @@ tags: [npc]
   - The salamanders guard the world from what is in the castle, the pilgrimage site of the Kyn'Ruthar who slew their ancestors. Told Wayne to keep the title quiet.
   - Blew up his own cell with a hidden stick of dynamite, posed as a guard to walk them across the bridge, and led them to the trial by combat.
   - Bit the head off a newt warrior (natural 20) and stuck a second stick of dynamite on the king's champion. Tagged Wayne in for the kill.
+- **[[Session 55 - A Visit from The Abyss|Session 55]].** Waited outside the Reliquary, set dynamite off around the collapsing tower, and had the lava canoe ready at the bridge, herding everyone in ("You, little pretty boy, get in here").

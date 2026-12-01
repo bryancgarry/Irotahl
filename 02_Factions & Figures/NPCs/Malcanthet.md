@@ -47,3 +47,4 @@ She wants a new Hollow Vessel, a new champion of the Abyss. She has chosen [[Way
 
 ## Played
 - In [[Session 21 - The Godhand]] she appeared with the Godhand and floated into Wayne's face: "You turned out to be so beautiful. My hollow vessel." She noticed Thimble is "a chaos born" and that Bog is unbranded. Named in the recap of [[Session 22 - A Long Night Ends]].
+- In [[Session 55 - A Visit from The Abyss|Session 55]] she stopped time at the summit. To Wayne: "*Magnifique.*" She darkened his stone, offered a mother's love, the brand removed, and "a place in what is to come," ripped out his sprout, and when he accepted, **put the Void Heart into his chest by cutting off her own hand inside it.** "I look forward to your welcoming party when the five of us arrive." To Thimble: "my little thief," a chaos born "just like me," and "ask your father... what he did to you."

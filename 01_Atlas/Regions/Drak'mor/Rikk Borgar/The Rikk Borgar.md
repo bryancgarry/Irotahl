@@ -26,7 +26,7 @@ The Goliaths' most sacred rite. Only warriors chosen by the Volkarr attempt it: 
 
 > [!secret] The first half of the Soul Armor
 > revealed:: false
-> The first half of [[The Soul Armor]] lies at the bottom. Wayne found it during his trial. The full memory of the bottom comes back to him in [[Session 55]], and with it the knowledge that he is the Kyn'Ruthar.
+> The first half of [[The Soul Armor]] lies at the bottom. Wayne found it during his trial. The full memory of the bottom comes back to him in [[Session 55 - A Visit from The Abyss|Session 55]], and with it the knowledge that he is the Kyn'Ruthar.
 
 > [!secret] The bottom is a battlefield
 > revealed:: false
@@ -34,4 +34,7 @@ The Goliaths' most sacred rite. Only warriors chosen by the Volkarr attempt it: 
 > When young Wayne reached the bottom, Malcanthet's voice offered him her stone and he took it, and at the same moment the remnant's eyes found him and a spark went into him. He came out carrying both. That's what a Kyn'Ruthar really is: a vessel that chose.
 
 > [!info] DM Note
-> Played as a memory in [[Session 55]], shown to Wayne by Malcanthet herself as part of her pitch. She isn't hiding the choice; she's sure he'll choose her. Ysgard tearing away here is one piece of the open question of how the planes were sundered, not the whole answer.
+> Played as a memory in [[Session 55 - A Visit from The Abyss|Session 55]], shown to Wayne by Malcanthet herself as part of her pitch. She isn't hiding the choice; she's sure he'll choose her. Ysgard tearing away here is one piece of the open question of how the planes were sundered, not the whole answer.
+
+## Played
+- **[[Session 55 - A Visit from The Abyss|Session 55]] (memory).** Young Wayne was sent down from the floating islands with glowing protective runes. He crashed down in the dark, found the guiding chants of the Goliaths of old, and his runes' gale caught his landing. Voices told him to go home; he kept going, past the bones of failed candidates, to a **rune slab like a felled tree trunk** with bones for roots. Moving fast, he sank through it into **a ley-lit chamber below: a petrified battlefield of giants and demons**. A voice said "Take it." **A light inside a set of armor** went into him as the armor crumbled to dust, and he blacked out.

@@ -318,6 +318,15 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - Failed the final Stilling, with two natural 1s on Wisdom. Began to petrify a second time, and **Jack's memory** pulled him out: mountaintop parkour, "You bag of rocks, do it again," goat stew, "One of these days, you will fly."
   - Came out as **ebony stone**, weightless, and drove his hand into the Remnant's chest. **Took the Shell of the Void Heart.** The Reliquary began to fall apart, and Malcanthet appeared at his shoulder: "You're even better than I could have imagined."
   - Learned he has Reliable Talent. Leveled to 8. The DM offered to let him swap *identify*.
+- **Session 55, A Visit from The Abyss.**
+  - **Cold open, the Void Trial:** young, a Cloud Goliath candidate. The elders wouldn't meet his eyes. Crashed his way down in the dark, found the guiding chants, and a natural 20 let his runes' gale catch him. Refused the voices telling him to go home. Found the rune slab, sank through it in a botched swan dive, and fell into a ley-lit battlefield of stone giants and demons. A voice: "There it is. Take it." A light inside a set of armor went into him, and he passed out.
+  - Malcanthet darkened his stone further and made her offer: a mother's love, the brand gone, a place in what's to come. "Are you trying to replace my mom?"
+  - She ripped the sprout out of his skull and burned it.
+  - History 22 (luck point): Jack's stories of the first Kyn'Ruthar. Being hollowed leaves room to fill with what he chooses.
+  - **Accepted: "Just get it over with."** She cut off her own hand inside his chest. **He has a calcified, beating heart.** [[Become the Hollow Vessel]] has begun.
+  - Perception 16 spotted Atul gliding down. Tripped on his new heart; Atul hauled him up.
+  - "I'm going to fill myself up to be a full vessel." "I kind of put my trust in Thimble."
+  - 27,000 salamander rupees.
 
 > [!info] DM Note
 > Attunement is full (Cloak of Protection, Blowgun of Warning, Silver Wings of Nerevath). Decide what the Shell displaces, since it attunes itself.

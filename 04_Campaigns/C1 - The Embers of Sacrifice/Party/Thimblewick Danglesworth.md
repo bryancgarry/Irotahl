@@ -143,3 +143,10 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - The Shades drained 5 Strength from him. A wild magic surge gave him pink bubbles whenever he spoke for a minute.
   - Cast Sickening Radiance on the Remnant, then went down to two blade strikes. Aalyn's Healing Word brought him back.
   - Leveled to 8.
+- **Session 55, A Visit from The Abyss.**
+  - **Malcanthet turned to him:** "My little thief... I feel your little fingers on my name." "You are a hungry one." She reminded him she'd called him a chaos born, "just like me," and told him to ask his father who he is **and what he did to him**.
+  - Front-row seat as Malcanthet put the Void Heart in Wayne's chest.
+  - Second-level *Shatter* (14) cracked the spire wall. Chaos die d12, no surge (d10 next).
+  - The Tome of Malcanthet has changed since meeting her: pages shifted, words and symbols different. Nothing on Lolth's weave.
+  - "If we want to take over the world, we want to take over the world."
+  - 27,000 salamander rupees. A river dog: 6 temp HP.

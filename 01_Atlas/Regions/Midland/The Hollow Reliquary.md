@@ -70,11 +70,12 @@ Pilgrims step off the edge and fall. Halfway down, gravity flips, and they land 
 - **The Hollow Vestige.** The pre-turn Vessel, a re-flavored Stone Golem at CR 8. It attacks Wayne first.
 - **Malcanthet** speaks through the fragment: tender toward Wayne, sending him to the Soul Sanctum, furious at Thimble over the Tome.
 
-## What Actually Happened (Sessions 53 and 54)
+## What Actually Happened (Sessions 53 to 55)
 - The Mind and Soul trials ran as described in [[Session 53 - What Is Left of You]]. [[King Atul Stonemarch|Atul]] couldn't pass the Soul trial and stayed on the Soul floor.
 - The Apex was cut down to a single summit chamber: a crystallized heart in a mass of void, with calcified branches.
 - The **Hollow Vessel Remnant** pulled the party into its domain, an obsidian sphere fed by three stone faces (Body, Mind, Soul). It's vulnerable to radiant damage. Its helm is a calcified copy, and the real one is somewhere in the world.
 - [[Wayne Kerr|Wayne]] tore the [[Shell of the Void Heart]] out of the Remnant's chest. The anchor is gone, and the Reliquary is coming apart. See [[Session 54 - The Heart of the Void]].
+- In [[Session 55 - A Visit from The Abyss|Session 55]] the party broke out of the spire and floated down. The Reliquary **collapsed in on itself and was ripped out of the plane**, just as the Godspire did; the fire sages' barrier opened to let the party out. The Lilac Hollow went with it. Atul got out.
 
 ## Loot
 - **Offering Hall:** about 1,500 gp in ancient mints and six 100 gp gems.

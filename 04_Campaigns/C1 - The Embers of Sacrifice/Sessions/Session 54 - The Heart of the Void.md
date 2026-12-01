@@ -28,7 +28,7 @@ tags:
 > - Leveling is on hold until called.
 
 > [!important] Played: "The Heart of the Void" (Episode 54)
-> [Watch on YouTube](https://www.youtube.com/watch?v=B-C3fRjw_Dg). Only the cold open and the Remnant were played. The fight ran very differently from this plan: the veins became three stone faces inside the Remnant's domain, Phase 2 became a three-save final stand, and **Wayne tore the Shell out of the Remnant's chest** instead of lifting it from a pedestal. The session ended with the Reliquary starting to come apart and **Malcanthet at Wayne's shoulder**. Sections 3 to 8 were not played. They stay here as the record, and [[Session 55]] picks up from Malcanthet. Where the table differs from this plan, the table wins.
+> [Watch on YouTube](https://www.youtube.com/watch?v=B-C3fRjw_Dg). Only the cold open and the Remnant were played. The fight ran very differently from this plan: the veins became three stone faces inside the Remnant's domain, Phase 2 became a three-save final stand, and **Wayne tore the Shell out of the Remnant's chest** instead of lifting it from a pedestal. The session ended with the Reliquary starting to come apart and **Malcanthet at Wayne's shoulder**. Sections 3 to 8 were not played. They stay here as the record, and [[Session 55 - A Visit from The Abyss|Session 55]] picks up from Malcanthet. Where the table differs from this plan, the table wins.
 
 ## What Happened at the Table
 

@@ -2,16 +2,16 @@
 type: questline
 campaign: C1
 aliases: [Hollow Vessel questline, The Vessel's Road]
-status: offered
+status: active
 tags: [questline, wayne]
 ---
 # Become the Hollow Vessel
 
 > [!summary] At a Glance
-> [[Wayne Kerr]]'s questline from [[Malcanthet]], offered in [[Session 55]]. If he accepts the [[Shell of the Void Heart]] into his body, she begins finishing what she started: making him the next Hollow Vessel, her weapon in [[The Second Sundering]]. Its counterweight is the Kyn'Ruthar road ([[The Soul Armor]], the Tyrn'Haka).
+> [[Wayne Kerr]]'s questline from [[Malcanthet]], offered in [[Session 55 - A Visit from The Abyss|Session 55]]. If he accepts the [[Shell of the Void Heart]] into his body, she begins finishing what she started: making him the next Hollow Vessel, her weapon in [[The Second Sundering]]. Its counterweight is the Kyn'Ruthar road ([[The Soul Armor]], the Tyrn'Haka).
 
 > [!info] DM Note
-> - **Status:** offered in Session 55. Update when Wayne answers.
+> - **Status:** **accepted in Session 55.** Malcanthet implanted the Void Heart in his chest. Stage 1 is done.
 > - If he refuses, the Shell goes **completely dormant** (no powers, no curse, no Hollowing). He can carry it, the offer stays open, and the questline waits until he accepts.
 > - Malcanthet reveals it **a stage at a time**. In Session 55 she gives only the shape ("a body, a mind, a soul; the body you have given me") and the first step (the shining mountain in the west).
 > - The deeds point Wayne at goals that serve the Godhand, not against the party directly. But the first big objective is helping start the war in Thimble's home city. Wayne can play along all the way to the wound and choose there, like the first Vessel did.

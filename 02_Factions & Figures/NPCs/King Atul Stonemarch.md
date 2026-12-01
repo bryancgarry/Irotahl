@@ -17,6 +17,7 @@ tags: [npc]
 ## Played
 - In [[Session 45 - Why Is This Here]] the party found plaques "by order of King Atul Stonemarch, third king of Durnhollow," dated about the year 400, and a pact for his marriage to a drow princess.
 - In [[Session 50.5 - The Wayne and Thimble Episode|Session 50.5]], [[Vistro IV]] called him an old friend: his queen ripped the Mind Medallion off his stone body.
+- In [[Session 55 - A Visit from The Abyss|Session 55]] he survived the Reliquary's fall: caved out the floor with his hammer and glided down on a gargoyle, smashed it on landing ("Not the time"), and hauled Wayne up when he stumbled. Rode out in Old Ash Tongue's canoe. Vistro took a knee before him; the two kings are talking, then Atul rejoins the party.
 
 ## Personality and Voice
 Grieving and brief. He does not look at the party. He looks at the doors.

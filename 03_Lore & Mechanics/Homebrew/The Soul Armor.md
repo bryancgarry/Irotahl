@@ -21,7 +21,7 @@ tags: [item, artifact]
 > [!secret] Two halves, like the Kingsoul
 > revealed:: false
 > The Soul Armor works like the Kingsoul charm in *Hollow Knight*: it comes in two halves that must be brought together.
-> - **The first half** lies at the bottom of [[The Rikk Borgar]]. [[Wayne Kerr|Wayne]] found it during his Void Trial and has no memory of it. The full memory comes back in [[Session 55]].
+> - **The first half** lies at the bottom of [[The Rikk Borgar]]. [[Wayne Kerr|Wayne]] found it during his Void Trial and has no memory of it. The full memory comes back in [[Session 55 - A Visit from The Abyss|Session 55]].
 > - **The second half** is found by walking the **Tyrn'Haka**, the Endless Climb. The climb is the Kyn'Ruthar's journey, and the second half is earned by embodying it.
 > - Combined, the halves become the Soul Armor.
 

@@ -17,6 +17,9 @@ tags: [item]
 ## Flavor
 The first fragment of [[The Void Heart]], taken from the summit of [[The Hollow Reliquary]] in [[Session 54 - The Heart of the Void|Session 54]]. Wayne tore it out of the Remnant's chest, which cut the stitch that held the Reliquary in the material plane.
 
+> [!important] Played
+> **[[Session 55 - A Visit from The Abyss|Session 55]]: Wayne accepted.** Malcanthet ripped open his chest and put the Void Heart in, cutting off her own hand inside him. He has a calcified, beating heart. It uses no attunement slot, and the curse and Hollowing track apply.
+
 > [!info] DM Note
 > - **Session 55:** Malcanthet offers to implant it. **If Wayne accepts**, she presses it into his chest, it uses no attunement slot, and the text below applies. This begins [[Become the Hollow Vessel]]. **If he refuses**, the Shell is completely dormant: a grey broken pendant with no properties, no curse, and no Hollowing, until he accepts.
 > - Wayne starts at 0 Hollowing. Jack's memory kept the void from taking its first point.

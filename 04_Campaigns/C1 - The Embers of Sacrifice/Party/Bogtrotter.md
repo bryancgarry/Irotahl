@@ -116,3 +116,8 @@ Bogtrotter is the only member of the party **not** branded. The Reliquary's bran
   - Jumped onto the central platform with his Ring of Jumping and breathed lightning. His surge (92) added 18 lightning damage.
   - Killed two Void Shades. Then jumped down and flanked with Nerevath, shattering the Remnant's knee for about 43 damage in a turn.
   - Levels to 8 with the party.
+- **Session 55, A Visit from The Abyss.**
+  - Felt no brand pain in Malcanthet's stillness.
+  - Punched out the wall Thimble cracked (28 to hit), opening the way out of the spire.
+  - Remembers none of the Godhand or Tiberius. "What the hell's a demon?" Wants beer.
+  - 27,000 salamander rupees. A river dog: 9 temp HP.

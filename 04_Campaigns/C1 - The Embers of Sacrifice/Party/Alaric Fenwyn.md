@@ -206,6 +206,13 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - Perception: the Remnant's helm is a calcified copy. The real one is out there somewhere.
   - Broke the **Vein of Mind** with a 4th-level Scorching Ray, with Rec lining up the shot.
   - Held on to the silver dragon egg in his bag through the Soul trial. Leveled to 8 in his "dragon dad" era, with proficiency in Animal Handling.
+- **Session 55, A Visit from The Abyss.**
+  - Frozen in Malcanthet's stillness and made to watch, brand searing.
+  - Cast *Feather Fall* on everyone and walked off the spire like he was going downstairs.
+  - Old Ash Tongue called him "little pretty boy." He liked it.
+  - History 23: the Reliquary's collapse matched the Godspire's in the Tall Oak Forest. History 15: Lolth's "weave" likely means arcane power tied to her.
+  - Felt Wayne's new heartbeat. "Why are these the beings you put your trust in?"
+  - 27,000 salamander rupees.
 
 > [!info] DM Note
 > Open: Fenril's story, whether Alaric knows the egg is Vaelindra's, and how the Soulvite shards came to him.

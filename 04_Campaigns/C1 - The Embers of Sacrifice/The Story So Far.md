@@ -1,8 +1,8 @@
 ---
 type: summary
 campaign: C1
-updated: 2026-11-13
-through: "[[Session 54 - The Heart of the Void]]"
+updated: 2026-12-01
+through: "[[Session 55 - A Visit from The Abyss|Session 55]]"
 tags:
   - summary
 ---
@@ -82,18 +82,20 @@ Beneath Hollowmere lies [[Durnhollow]], a ruined dwarven city of silver and Soul
 
 ---
 
-## Part Seven: The Hollow Reliquary (Sessions 52 to 54)
+## Part Seven: The Hollow Reliquary (Sessions 52 to 55)
 
 - **[[Session 52 - The Hollow Reliquary|Session 52]].** The fire sages parted the barrier around **[[The Hollow Reliquary]]**, an Abyssal temple honoring the Hollow Vessel. Outside stood King Atul's army, all stone, frozen mid-charge. The Mind Medallion woke **King Atul**, and he went in with them. The party passed through the nave, fell through the Turning, and broke the Chamber of Body.
 - **[[Session 53 - What Is Left of You|Session 53]].** The Mind trial: needles of void, false paths, and guiding each other blind. Wayne let a needle in willingly. The murals spoke of the Goliath chant Tyrn'Haka, the Endless Climb. In the Soul trial they rode a blade into the Vessel's memories. **Wayne and Thimble became the blade**, and their brands darkened. **Aalyn, Alaric and Bog held on.** Aalyn spent his free natural 20, his golden bowstring blazed, and **Sumina's soul appeared**, until Lolth erupted from a nest of spiders ("Insolent child") and dragged her back. King Atul, a mind with no soul, couldn't pass and stayed on the Soul floor. At the summit, the Hollow Vessel Remnant rose.
 - **[[Session 54 - The Heart of the Void|Session 54]].** Thimble remembered the crystal gallery in Glimmerstone and his father's slap, and something in him wouldn't let the void take it. The Remnant pulled everyone into its domain, fed by three stone faces. Wayne broke Body, Aalyn broke Soul under a cloak of gold, and Alaric broke Mind. The Remnant's last stand began turning Wayne to stone again, and Jack's memory broke him free ("One of these days, you will fly"). His stone came back darker, an ebony. **Wayne tore the Shell of the Void Heart out of the Remnant's chest.** The Reliquary began to come apart, and a voice spoke at his shoulder: *"Oh, how perfect you are."*
+- **[[Session 55 - A Visit from The Abyss|Session 55]].** In a memory, young Wayne went down into the Rikk Borgar, sank through a rune slab into a buried battlefield of stone giants and demons, and took in a light from a set of armor before blacking out. At the summit, time stopped. Malcanthet offered Wayne a mother's love and an end to his brand, and told Thimble he is a chaos born like her: "ask your father what he did to you." Lolth came for Aalyn, **shattered his golden bowstring**, and told him she found him "dangling from a noose in the woods." She'll take Sumina from him for good unless he brings her the spindle. **Wayne accepted Malcanthet's offer**, and she put the Void Heart into his chest. He has a beating heart again, calcified but alive. The party broke out of the falling spire and floated down. Atul glided to safety and Old Ash Tongue had the canoe waiting. The Reliquary collapsed and vanished from the world, like the Godspire. Vistro welcomed them as champions.
 
 ---
 
 ## Where Things Stand
 
-- The party is at the summit of a collapsing Reliquary, with **Malcanthet** at Wayne's shoulder. **Wayne holds the Shell.**
-- **King Atul** is still on the Soul floor below.
-- Wayne and Thimble's brands are dark. Aalyn still wears the gold cloak. Lolth knows he reached for Sumina.
-- Still waiting above and below: Vistro's reaction, the vault of four doors and the Soulvite Colossus, the airship part for Bifflefapple, Vashara and the missing patrons, the Temple of 1000 Candles and Lolth's Spool, Luna's fate, Alaric's silver egg, and the Goliath elders' call home.
+- The Hollow Reliquary is gone. The party is in Vistro's salamander city, celebrated as champions, with 27,000 salamander rupees each and Arose's General Wares on the way back.
+- **Wayne has the Void Heart in his chest** and has started down Malcanthet's road, meaning to fill himself with what he chooses.
+- **Aalyn's bowstring is broken.** Lolth wants her spindle, and he wants to live.
+- **King Atul is alive** and talking with Vistro before rejoining the party.
+- Still waiting: the rest of Durnhollow's lava floor, the vault of four doors and the Soulvite Colossus, the airship part for Bifflefapple, Vashara and the missing patrons, the Temple of 1000 Candles, Luna's fate, Alaric's silver egg, and the Goliath elders' call home.
 - Ahead, eventually: **Glimmerstone**, Thimble's home city, and the World Games.

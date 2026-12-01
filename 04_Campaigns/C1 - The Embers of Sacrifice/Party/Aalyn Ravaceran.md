@@ -143,10 +143,11 @@ tags: [pc]
 
 ## The Truth
 > [!secret] The thread
-> revealed:: false
+> revealed:: partial
 > Aalyn didn't just sit under the winter tree. He hanged himself from it. At the moment of death, Lolth freed him from the rope and wound her own thread around his neck instead, binding him to her service in exchange for power. He has no memory of it. **When he lashes out against Lolth, his neck tightens in pain.** He doesn't know why.
 > The winter tree is the setting for his scenes with Lolth. It is where the contract was made.
 > **Open:** whose voice he heard that night: Sumina's, Lolth wearing it, or both.
+> **Revealed in Session 55:** Lolth told him she found him "dangling from a noose in the woods" and that he has locked the memory away.
 
 > [!secret] Sumina is Verenestra
 > revealed:: partial
@@ -162,6 +163,7 @@ tags: [pc]
 > revealed:: false
 > The "golden bowstring" that blazed in the void is *Lolth's Bowstring*, his Hexblade pact weapon: a gold-plated rapier with a white hilt, empowered by his contract with Lolth, with more abilities that wake as the bond deepens. When he defied her, it was her own weapon that burned brightest.
 > **Open:** whether that was Lolth's power answering him, Sumina reaching through the pact, or the thread straining.
+> **Session 55:** Lolth shattered it in her hand. The DM: "essentially rendered unusable."
 
 > [!secret] Lolth's reaction
 > revealed:: false
@@ -340,6 +342,14 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - The Remnant threw one of his Eldritch Blasts back at him. Unsettling Words: "You look like the Grim Reaper's aborted fetus."
   - Healing Word at 2nd level brought Thimble back up.
   - Leveled to 8: Font of Inspiration and third-level bard spells.
+- **Session 55, A Visit from The Abyss.**
+  - Frozen in Malcanthet's stillness, his brand searing. Then snow, and **Lolth** with a hand around his throat and two extra eyes: "I am not as nice as my sister."
+  - Grinned at her. She **shattered his golden bowstring rapier** in her hand.
+  - Asked why she chose him. **"This pathetic thing I found dangling from a noose in the woods... Locked away from the memory."** She'll never let him find Sumina if he breaks their contract.
+  - Promised to find her spindle. She held up the offering he once left on her statue: "I am always listening."
+  - Flew on his winged boots in the escape, pushing debris away from the others. Lost the Lilac Hollow's flowers.
+  - Told the party about the thread, and part of the truth: a bad time, a voice in the woods, a yes. "Now I kind of want to live, like really bad." Wants to ask Luna.
+  - 27,000 salamander rupees. A river dog gave him the worst IBS in the land (6 damage).
 
 > [!info] DM Note
 > The gold cloak is Sumina's protection, still with him after the Soul trial. Decide whether it lasts beyond the Reliquary.

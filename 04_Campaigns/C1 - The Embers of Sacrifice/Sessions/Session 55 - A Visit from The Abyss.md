@@ -3,12 +3,13 @@ type: session
 campaign: C1
 session: 55
 date:
+video: "https://www.youtube.com/watch?v=7kWdet3cSsQ"
 arc: "[[The Hollowmere Arc]]"
-status: prep
+status: Done
 tags:
   - session
 ---
-# Session 55
+# Session 55: A Visit from The Abyss
 
 **Party:** Level 8 ([[Aalyn Ravaceran|Aalyn]], [[Alaric Fenwyn|Alaric]], [[Bogtrotter]], [[Thimblewick Danglesworth|Thimble]], [[Wayne Kerr|Wayne]])
 **Ref:** [[Session 54 - The Heart of the Void]], [[Malcanthet]], [[Lolth]], [[Become the Hollow Vessel]], [[Shell of the Void Heart]], [[The Rikk Borgar]], [[The Hollow Reliquary]], [[Vistro IV]], [[King Atul Stonemarch]], [[Durnhollow]]
@@ -26,6 +27,119 @@ tags:
 > - Aalyn: the gold cloak from his free natural 20 is still on him.
 > - **Atul is still on the Soul floor.** Whether he survives the Collapse decides a lot of Part Two.
 > - **Changes from the Session 54 plan:** the party already holds the bronze and silver keys. The **gold key** has moved to the **Silver Foundry**. The airship part is now the **air elemental focusing core**. The **Soulvite Forge** runs on three containment orbs and six control panels, not the Power Station's heat. **Vashara at the doors** (Session 54, section 6) is held for later; she doesn't appear this session.
+
+> [!important] Played: "A Visit from The Abyss" (Episode 55)
+> [Watch on YouTube](https://www.youtube.com/watch?v=7kWdet3cSsQ). The level-up counted as a long rest. Wayne's cold open went down into the Rikk Borgar, through a rune slab, to a stone battlefield of giants and demons, where a light inside a set of armor went into him. Malcanthet stopped time at the summit, made her offer, and turned to Thimble. Lolth came for Aalyn, shattered his golden bowstring, and told him she found him dangling from a noose. **Wayne accepted: Malcanthet put the Void Heart into his chest.** The party broke out of the falling spire and floated down on Feather Fall. Atul glided down on a gargoyle, and Old Ash Tongue had the canoe waiting. The Reliquary collapsed and was ripped out of the plane. Vistro welcomed them home as champions and paid each of them 27,000 salamander rupees. **Sections 3 (the Collapse stages) and 5 to 11 (the lava floor) were not played.** Where the table differs from this plan, the table wins.
+
+## What Happened at the Table
+
+**Before the session**
+- Everyone is level 8. **The DM let the level-up count as a long rest**, and warned not to expect another long rest for the rest of the underground adventure, which is nearing its end.
+- Feat talk: one player was weighing Magic Initiate (Wizard) so Alaric "actually taught" them something, and *Find Familiar* for a second Rec. Another was weighing Inspiring Leader over War Caster.
+
+**The DM's recap** *(differs slightly from the Session 54 note)*
+- Bog's breath weapon was amplified, about an extra 4d10, and Bog doesn't know why.
+- Wayne failed all three Stilling saves, the third on a natural 1, and **turned that natural 1 into a natural 20 with his luck point**. "He bent the laws of causality to fit the narrative he wished to tell."
+
+**The stillness**
+- Malcanthet appeared over Wayne's shoulder: "Oh, how perfect you are." Time stopped. Everyone was frozen in place and made to watch.
+- **The brands seared** on everyone except Wayne and Bog, with a pain they hadn't felt since Oakhollow.
+
+**Cold open: the Void Trial** *(Wayne)*
+- A young, more hopeful Wayne of the Cloud Goliaths, chosen as a Kyn'Ruthar candidate by the Volkarr, sent down into the Rikk Borgar from the floating islands, bearing glowing runes of Goliath and giant protection.
+- **Insight:** the elders who prepared him wouldn't meet his eyes. Many candidates never came back up, and some Volkarr think the trial is a death sentence.
+- **The descent:** a few thousand feet of rock caves, then heat and seams of red, orange and yellow, and swirling energy. In the dark he failed Acrobatics and clipped a stone bridge, then failed Athletics and slammed into the ravine wall. Concussed, spiraling.
+- He reached for his psionic senses (Wayne compared it to Goliath Skyball). **Perception:** the Goliath chants echo off the walls, the guiding hymns of the Goliaths of old. He saw a platform 100 ft below. **Natural 20 on Acrobatics:** his runes lit up and a gale from the shamans' magic slowed his landing.
+- **Wisdom save failed:** voices whispered sweet nothings. *Stop. Do not go further. You can go home.* Wayne: "Ew, get out of my ear." It was a long way back up, so he kept going, and the DM named it his first step in embodying the Endless Climb.
+- **Survival (low):** he wandered the bottom for a long time, past the bones of candidates who didn't survive the fall.
+- **The rune slab:** following the trail of bodies, he found a huge, perfect slab like the trunk of a felled tree, with spiraling runes at its center and bones, not roots, jutting from its sides. His own runes began to glow. On an Investigation of his own body, every arcane point in him was glowing, "like dotting stars and supernovae."
+- Standing on the runes did nothing but surge energy through him (Con save failed). The Endless Climb means action, not standing still. He jumped (Athletics 9) and sank to the ankle before being pushed back out: the slab isn't solid if he's moving fast enough.
+- He climbed a spine of vertebrae jutting from the slab, about 75 ft up, and swan-dove. Failed Acrobatics: he slipped, bonked his knee and flipped, but landed in the rune circle anyway. He tunneled through the stone like jelly, in a shower of runic sparks, and came out into **a chamber beneath the Rikk Borgar**.
+- **Ley lines** funnel around that chamber and bloom out, lighting it. Below: **an expansive stone battlefield of petrified giant warriors and demons**, the jotun of old. Demons gnawing at giants, a giant's severed hand with its blood fountain frozen in stone.
+- **A different voice:** "There it is. Take it." At the center of the battlefield, **a small flickering light inside a set of armor**. Wayne failed his Investigation checks, so he doesn't know what it is.
+- He reached for the light. Before he touched it, energy swirled and coalesced, **the armor flickered into dust, and a force took host in his body**. He blacked out.
+
+**Malcanthet and Wayne**
+- "*Magnifique.* Look at you. Look what you have done." She ran a finger along his stone. "Not many have stood where you stand... They could not do what you have just done. Tell me, what does it feel like?" Wayne: "Kind of slimy." (She meant the heart. It's "kind of squishy.")
+- Two flicks on his stone, and **it darkened further, to a calcified ebony**.
+- "So interesting that you have made your way here without even my instruction. Do you wish to continue what we had started?" Wayne: "Are you trying to turn me into that guy?" "Oh, you could be so much more than him."
+- "Don't I already have one of those?" (a heart). "Forgive me, I left you unfinished. You are not quite what I intended, but you have shown great promise... You have exceeded my expectations in every way."
+- **Her price and her offer:** "Should you choose to follow me and accept a mother's love, a mother's grace, I could rid you of that little wrinkle" (the brand). Wayne: "Are you trying to replace my mom?" "I'm not trying to replace your mother, *if you even remember who she is*." She offered a mother's love and, if he's strong enough, "a place in what is to come." She won't say what that is unless he accepts. Like the pilgrims who pledged themselves to "my first child," he must make the same devotion to her.
+
+**Malcanthet and Thimble**
+- "My little thief." "I can feel you every night... reading about me. I feel your little fingers on my name."
+- "You are a hungry one. Not for gold. For something much deeper." Thimble: he wants to understand power and himself, he read about her, and "you are pretty cool."
+- "You and me, we are a lot more alike than you think." A horned silhouette flickered in the distance as she reminded him of the ascension of "my brother," where she called him **a chaos born, just like me**.
+- "You don't quite know about your origins, so that is not my story to tell." On his father: "I can't say I know your father. But maybe you should start by asking him some questions about who you are, **and what he did to you**."
+
+**Lolth and Aalyn**
+- Snow fell. Lolth appeared over Aalyn's shoulder with a hand around his neck, made him watch, then turned his head to her as **two extra eyes** opened in her rage.
+- "I am not as nice as my sister. You've been calling my name. I am unhappy with your performance. This little trick you pulled, I've taken care of it." She berated him for failing his one task: "You are nothing without me."
+- Aalyn gave her a grin. She took his **golden bowstring rapier** and **shattered it in her hand**; it drifted away in specks. If he fails or disobeys again, that's the least of his worries: spiderlings will lay eggs in him, and eternal torment is "just the beginning."
+- Aalyn: "Why did you choose me?... You need us for something. You keep us alive."
+- **Lolth: "This pathetic thing I found dangling from a noose in the woods... Did you forget? Locked away from the memory."** She didn't choose him: she found someone groveling at life who could serve her.
+- "She is not yours, and you will never find her should you break our contract. Your lost little love. That winter tree."
+- **The choice:** find her spindle of thread, or kiss his love goodbye. Aalyn: "I'll find it." The darkness "is still there." She: bring it to her, no more insolence, or she'll let him hear Sumina scream.
+- Aalyn: "You forced my hand." Lolth: "Not answering my calls has forced my hand." She held up **the little offering he once gave her statue**: "I am always listening." She faded.
+- *Out of character:* asked whether Lolth's true name is in the Tome of Malcanthet. The DM: no. It might be in a Tome of Lolth.
+
+**Wayne accepts**
+- Wayne: where does the journey lead? Only if he accepts. Will it make him not stone? "Why would you want that? You're so much more perfect as you are."
+- **She ripped the sprout out of his body**: three leaves, with roots that had grown into his skull. "After you are hollowed out, it makes room for other stuff to grow." She burned it to ash. "You won't be connected to anything much longer."
+- "You will become my hollow vessel." Wayne: "But what if I want to be like a full vessel?" **History 19, bent with a luck point to 22:** he remembered Jack's stories of the old Goliaths and **the first Kyn'Ruthar**. The Reliquary never told how the Vessel ended. Being hollowed may not be a death sentence: it leaves room for change. Wayne: "It leaves room to fill with what I choose."
+- How it's done: she would place the Void Heart in his chest, ripping it open. "You just saw a fragment of the very first one I have done this to." The Remnant was "not the physical first vessel, merely a voidling of his power. You are not ready to see the true original vessel in all his glory."
+- Wayne: "Is it going to hurt?" She shook the spire to hurry him. **"You know what, just get it over with."**
+- **The implant:** Thimble had a front-row seat. Wayne was lifted into the air on his back. His stone chest exploded in a shower of Wayne pebbles. Calcification from the walls and branches formed over her hand inside his chest, and at the wrist **she cut off her own hand inside him** and grew a new one. For about five seconds it felt like a shotgun blast to the spine. Then she sealed him up, and **he felt a beating heart in his chest, calcified but alive**.
+- "Now, don't go and get yourself killed, my love... I will be in touch, but I think you're going where I need you. **I look forward to your welcoming party when the five of us arrive.**" She was gone.
+
+**Escape from the spire** *(the Collapse stages weren't run)*
+- Lava began pouring through the cracks. Thimble's 2nd-level *Shatter* (14) opened a slim crack. His chaos die was a d12 and didn't surge (d10 next). Bog's unarmed strike (28 to hit) knocked out a hole big enough for everyone.
+- **Old Ash Tongue**, left outside, was setting dynamite off around the crumbling tower.
+- Wayne's Perception 16: **King Atul** had caved out the floor with his hammer and was gliding down holding a gargoyle's legs.
+- Alaric cast *Feather Fall* on everyone and walked off the ledge like he was walking downstairs. Aalyn, flying on his winged boots, pushed people away from falling debris. They landed on a stone outcropping.
+- **The Lilac Hollow was lost** in the collapse ("No, my flowers").
+- Atul landed in a barrel roll and shattered his gargoyle with his hammer: "Not the time." Everyone ran for the canoe. Wayne, still getting used to his new heart, tripped over a statue, and Atul power-lifted him and ran behind him.
+- Old Ash Tongue had the lava canoe at the decayed bridge: "Let's go, guys!" He called Alaric "little pretty boy." Atul got in.
+- **The Reliquary collapsed in on itself** and was ripped out of the plane. The fire sages' barrier opened to let them out and re-formed, and a spatial boom lit the field to the top.
+- **Alaric's History 23:** the collapse looked just like the Godspire in the Tall Oak Forest when it collapsed and vanished.
+- Aalyn on Wayne: "Where'd you find time to get a haircut?" Wayne is missing the sprout. He has a leaf-shaped tan line.
+
+**The crossing and the talk**
+- Stray gargoyles were loose. Vistro skewered one with a flame trident that split in two in front of the canoe.
+- **Thimble's Tome:** Investigation with advantage. Pages have shifted and words and symbols have changed since meeting Malcanthet. Nothing on a web or weave, since that's not her domain.
+- **Aalyn told the party** Lolth threatened him and wants her thread or weave. Alaric's History 15: a weave suggests arcane power tied to Lolth.
+- Aalyn's partial confession: he was in a really bad spot in life, heard a voice in the woods offering help, and said yes. Back then he didn't care if he died. "Now I kind of want to live, like really bad."
+- He'd like to ask Luna about the thread. Someone also mentioned remembering a spell from growing up for talking to someone far away, to use once they're settled.
+- Wayne put Alaric's hand on his chest: a heartbeat. "I'm going to fill myself up to be a full vessel." Alaric: "Why are these the beings you put your trust in?" Wayne: "To be honest, I kind of put my trust in Thimble." Thimble: "If we want to take over the world, we want to take over the world."
+- Bog doesn't remember the Godhand, Tiberius, or any of it. "What the hell's a demon?" He wants beer.
+
+**Vistro's welcome**
+- "Salamander people, your champions have returned, and they have vanquished the evil that has plagued our shores for centuries!" A day of revelry.
+- **Reward: each PC gets 27,000 salamander rupees.** Valid only in salamander kingdoms. The table joked they're worth about five gold.
+- **River dogs:** Bog 9 temp HP, Thimble 6 temp HP. Aalyn rolled a 4 and took 6 damage from the worst IBS in the land, and went to "the salamander hole."
+- Shopping: **Arose's General Wares**, on the central canal on the way back to the dwarven ruins.
+- **Vistro took a knee before King Atul.** The two kings have matters to discuss about Atul's return. Atul will join the party for the journey back afterward.
+- Session ended there, before the shopping.
+
+> [!secret] New lore improvised at the table
+> revealed:: true
+> - The bottom of the Rikk Borgar has a **rune slab like a felled tree trunk**, with bones for roots. Moving fast enough, a candidate passes through it into a **ley-lit chamber below**: a petrified battlefield of giants and demons.
+> - At its center, a light inside a set of armor. The armor turned to dust and the energy went into young Wayne.
+> - Malcanthet's line "you have made your way here without even my instruction" suggests his trial path wasn't her doing.
+> - **Malcanthet implanted the Void Heart by cutting off her own hand inside Wayne's chest.** He has a calcified, beating heart.
+> - Lolth said she found Aalyn **dangling from a noose in the woods**, and that he has locked the memory away.
+> - The Reliquary's collapse matched the Godspire's.
+
+> [!warning] Changes that affect Session 56
+> - **Wayne accepted.** The Void Heart is in his chest. [[Become the Hollow Vessel]] has begun. Hollowing 0 *(confirm)*. He no longer has the sprout.
+> - **Aalyn's golden bowstring rapier was shattered** by Lolth. The DM said the item is "essentially rendered unusable."
+> - **King Atul survived** and is with Vistro, then rejoins the party. The Mind Medallion's charge question still stands.
+> - The Collapse stages, the Lilac Hollow, the Offering Hall, and the Reliquary's other loot are gone.
+> - Vashara didn't appear.
+> - Each PC has 27,000 salamander rupees, and Arose's General Wares is on the way back. No long rests expected.
+> - The lava floor (sections 5 to 11) is still ahead.
+
+---
 
 ## Pacing
 
@@ -1046,3 +1160,13 @@ Each homebrew item has its own note in `03_Lore & Mechanics/Homebrew`:
 - [ ] Forge ratio locked (3:1 or 1:1), any orb cracks, what was crafted
 - [ ] Vault rolls and who got what
 - [ ] Whether the hearth-room circle was copied
+
+- [x] Wayne's answer: **accepted.** Malcanthet implanted the Void Heart. Hollowing *(confirm, presumably 0)*.
+- [x] Lolth and Aalyn played: bowstring shattered, the noose revealed, the spindle task restated.
+- [x] Atul survived and rode out with the party; he's talking with Vistro, then rejoins.
+- [x] Vistro's reward: 27,000 salamander rupees each, and the welcome as champions.
+- [ ] The Collapse stages, the Offering Hall grabs, and the fire sage at the doors: not run. The Reliquary is gone.
+- [ ] The light in the armor at the bottom of the Rikk Borgar: confirm it is the first half of [[The Soul Armor]] (or the Vessel's spark).
+- [ ] Aalyn's golden bowstring rapier: destroyed, or only its properties lost?
+- [ ] Vistro's boon (from the plan), if any beyond the rupees.
+- [ ] The lava floor (sections 5 to 11) carries over to Session 56.

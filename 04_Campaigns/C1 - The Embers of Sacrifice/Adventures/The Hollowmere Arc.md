@@ -47,7 +47,7 @@ The party's current arc, in the city of mists and the ruins beneath it.
 - [[Session 52 - The Hollow Reliquary]]
 - [[Session 53 - What Is Left of You]]
 - [[Session 54 - The Heart of the Void]]
-- [[Session 55]]
+- [[Session 55 - A Visit from The Abyss|Session 55]]
 
 ## Threads
 - **The city.** V's Lounge and the missing patrons, Lolth's Spool, the Temple of 1000 Candles, Luna's arrest, Selara and the baroness, and Vaelindra's egg. See [[Hollowmere]] and [[Quest Log]].

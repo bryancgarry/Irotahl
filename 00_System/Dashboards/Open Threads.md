@@ -7,8 +7,13 @@ tags: [dashboard]
 Undecided lore and loose ends. Check items off as they get settled, and move the answer into the relevant note.
 
 ## Next Up
-- [ ] **Session 55, Wayne's kickoff.** Malcanthet's dialogue that sets him toward becoming a fully realized Hollow Vessel, and the full memory of the bottom of his Void Trial: finding the first half of [[The Soul Armor]] and learning he is the Kyn'Ruthar.
+- [x] **Session 55, Wayne's kickoff.** Malcanthet's dialogue that sets him toward becoming a fully realized Hollow Vessel, and the full memory of the bottom of his Void Trial: finding the first half of [[The Soul Armor]] and learning he is the Kyn'Ruthar.
 - [ ] [[The Soul Sanctum]]: Wayne's next destination after the Reliquary. Its interior, what remains inside, and whether its hollowers still labor there.
+
+- [ ] The light inside the armor at the bottom of the Rikk Borgar (Session 55): the first half of the Soul Armor, the Vessel's spark, or both?
+- [ ] Aalyn's shattered golden bowstring (Session 55): what replaces his pact weapon?
+- [ ] What spell Aalyn (or Alaric) remembered for talking to someone far away, and asking Luna about the thread (Session 55).
+- [ ] Malcanthet's "welcoming party when the five of us arrive" (Session 55).
 
 ## Cosmology and History
 - [x] Which Godhand rose at the Second, Third, and Fourth [[Moon Darkenings]]: Baphomet, Malcanthet, Orcus, about 1,000 years apart.
@@ -30,7 +35,7 @@ Undecided lore and loose ends. Check items off as they get settled, and move the
 - [ ] **Void-touched feat** for Wayne and Thimble: a small permanent buff and a small permanent drawback.
 - [ ] Whether Wayne's resistance to the Stilling (Session 54) becomes a trait, and what his ebony stone means.
 - [x] Which item the Shell displaces: none. If Wayne accepts, it's implanted and uses no attunement slot.
-- [ ] Wayne's answer to Malcanthet in Session 55, and the [[Become the Hollow Vessel]] questline's Glimmerstone objectives (plan with the Glimmerstone arc).
+- [x] Wayne's answer to Malcanthet in Session 55 (accepted), and the [[Become the Hollow Vessel]] questline's Glimmerstone objectives (plan with the Glimmerstone arc).
 - [ ] Thimble and Malcanthet's invitation ("come and find me"): his own temptation in the Glimmerstone arc.
 - [ ] Aalyn's gold cloak: does Sumina's protection last beyond the Reliquary?
 - [ ] The Kindred Flame: what the 50 gp offering is, and what the fused Nerevath and Vistro summon becomes.
