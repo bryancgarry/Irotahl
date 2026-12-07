@@ -31,7 +31,7 @@ tags:
 ---
 
 > [!important] Played: "Put it on the grill" (Episode 56)
-> [Watch on YouTube](https://www.youtube.com/watch?v=v4lzavTHh_8). The cold open was Aalyn's memory: a backyard concert for the farm animals, his mother's advice on the walk into town, and the first time he met a silver-haired, lavender-eyed girl, who decided they were friends. In the salamander city, Old Ash Tongue took the party to **Char's Family Deals and Discounts**, where the shopping turned into a farce. Bog slept with Char in the back room, Aalyn disguised himself as Char and rang everything up as free, and Bog fought Char's husband and beat him unconscious. The party left with a mithral chain shirt, a drum, a grimoire and every healing potion in the shop. At the docks, Vistro sent the party off as heroes ("the Off-Branded Misfits"), and on the ferry Wayne summoned his own familiar, Boulder. King Atul told Aalyn about his queen's corruption and the vault that holds her research. The session ended as they reached Durnhollow's shore, with Atul asking: **"You have not heard the prophecy of the Second Sundering?"** The memory's promise beat, Pip's lost toy, and sections 2 to 8 (the lava floor) were not played. Where the table differs from this plan, the table wins.
+> [Watch on YouTube](https://www.youtube.com/watch?v=v4lzavTHh_8). The cold open was Aalyn's memory: a backyard concert for the farm animals, his mother's advice on the walk into town, and the first time he met a silver-haired, lavender-eyed girl (Sumina, though she wasn't named), who decided they were friends. In the salamander city, Old Ash Tongue took the party to **Char's Family Deals and Discounts**, where the shopping turned into a farce. Bog slept with Char in the back room, Aalyn disguised himself as Char and rang everything up as free, and Bog fought Char's husband and beat him unconscious. The party left with a mithral chain shirt, a drum, a grimoire and every healing potion in the shop. At the docks, Vistro sent the party off as heroes ("the Off-Branded Misfits"), and on the ferry Wayne summoned his own familiar, Boulder. King Atul told Aalyn about his queen's corruption and the vault that holds her research. The session ended as they reached Durnhollow's shore, with Atul asking: **"You have not heard the prophecy of the Second Sundering?"** The memory's promise beat, Pip's lost toy, and sections 2 to 8 (the lava floor) were not played. Where the table differs from this plan, the table wins.
 
 ## What Happened at the Table
 
@@ -49,7 +49,7 @@ tags:
 - Aalyn's player: young Aalyn worried the other kids were smarter and further along in their magic, and music was all he had, which nobody back home saw as worth much. His mother's words helped him relax.
 - **Perception 17:** at a fruit stall, a woman with a woven basket, and hiding behind her a young girl with **light lavender eyes and hair silky as the moon, silver**. His heart skipped and he coughed. Her mother nudged her forward.
 - She: "I like your singing. My mom says your mom says you sing to animals." He: they're the only ones who really listen, them and his mom. She: "**We're going to be friends now.**" She grabbed his hand: "Come on. I have a frog I want to show you." The two mothers nodded to each other.
-- The memory ended there, a happy one surfacing at a moment when things seemed shattered. *(Her name wasn't said, and the promise beat from the plan wasn't played.)*
+- The memory ended there, a happy one surfacing at a moment when things seemed shattered. *(Her name wasn't said, but the DM confirms she is **Sumina**. The promise beat from the plan wasn't played.)*
 
 **Shopping in the salamander city**
 - Thimble announced the 27,000 rupees were worth about twenty bucks. **Bog gave all his rupees to Thimble.**
@@ -70,8 +70,8 @@ tags:
 - *Hold Person* broke as Bog walked out, still exposed. The husband: "Did you [sleep with] my wife?" Bog: "Are you blind?" The husband: "You're dead dragon meat."
 - **The fight:** the husband swung, slipped and fell prone. Bog grappled him (29). The husband grabbed Bog and cast *Burning Hands* from a piece of jewelry. Bog failed the Dex save, but Evasion halved it: **his right testicle is scorched black**. The husband elbowed Bog (2 damage) and broke the grapple, throwing Bog into a shelf of bottles.
 - Wayne (Perception): the kids do kind of look like Bog. The middle kid: "I always thought we looked more like Uncle Sabin." **Char:** "This ain't my first rodeo." Sabin is her husband's supposed "brother," who isn't a salamander: **a red dragonborn who visits from time to time**. He and Bog are the only dragonborn she's ever seen. Alaric told her to explain it to the kids before it messes them up.
-- Wayne put a stack of rupees on the counter for repairs. Someone cast *Dissonant Whispers* during the brawl.
-- **The wands:** Wayne fired *Magic Missile* from a wand through the shop window, grazing Old Ash Tongue outside. Alaric had swapped wands: Wayne ends up with the **Wand of Magic Missiles**, and Alaric keeps the other.
+- Wayne put a stack of rupees on the counter for repairs. **Aalyn cast *Dissonant Whispers*** on Char's husband during the brawl.
+- **The wands:** Wayne fired *Magic Missile* from a wand through the shop window, grazing Old Ash Tongue outside. Alaric had swapped wands with Wayne. **Both wands stay in the party**; the DM says who holds which doesn't matter.
 - **Alaric bought every healing potion** with the leftover rupees: **5 Potions of Healing and 3 of Greater Healing**.
 - **Bog's natural 20:** he finished the husband off by violating him in front of his wife and kids, knocking him unconscious, and left with a kiss on the cheek. Char: "Pleasure doing business with you boys. Come back again sometime."
 - Thimble ran back for Old Ash Tongue's Hot Ones and tossed one gold coin behind him. Ash Tongue: "Y'all crazier than me... You guys got to get out of here, 'cause that dude holds a grudge."
@@ -87,6 +87,7 @@ tags:
 **The ferry**
 - Alaric explained the wand swap to Wayne with *Minor Illusion*, and **Wayne cast an illusion himself**. Alaric was elated: "I have to tell Professor Bifflefapple." Wayne tried a fireball with hand signs; nothing.
 - Alaric showed Wayne the *Find Familiar* ritual with his own candles, and **Wayne summoned a familiar**, thick and rock-like, and named it **Boulder**. Boulder became Thimble's hoverboard. Alaric warned him not to combine wizard magic with Thimble's Tome: "the worst thing you could imagine would probably happen."
+- **Wayne took Magic Initiate (Wizard)** at level 8: *Minor Illusion* and *Find Familiar*. **Boulder is a living demiplane, like Rec.**
 - Alaric felt for evil magic around the party. Thimble: "I'm only slightly evil. I just do what's fun."
 
 **Atul and Aalyn** *(quietly, while the others played)*
@@ -104,6 +105,7 @@ tags:
 > - Aalyn's childhood instrument was a cheap banjo-lute from town. The melody in his head is one he grew up hearing.
 > - **Sabin**, a red dragonborn, visits Char's family now and then; the kids may be his. A dragonborn in the salamander city.
 > - Char's husband carries jewelry that stores *Burning Hands*.
+> - Boulder, like Rec, is a living demiplane.
 > - Dwarves today live mostly in an enclosed land in the north of Midland.
 > - Atul's queen was of drow origin; a pale gemstone from her first visit to the temple corrupted her. A vault at the bottom of Durnhollow holds her research.
 > - **In Atul's time there were three Godhand**, and Durnhollow's research was preparing for a fourth ascension. He knows a prophecy of the Second Sundering.
@@ -111,8 +113,8 @@ tags:
 > [!warning] Changes that affect Session 57
 > - **Session 57 opens on Atul's answer:** the prophecy of the Second Sundering, on Durnhollow's shore.
 > - **Atul is with the party** and will point them to the vault with his queen's research.
-> - **New gear:** Thimble's mithral chain shirt, Aalyn's Rhythm-Maker's Drum, Alaric's +1 Arcane Grimoire (*Flaming Sphere* to copy), Wayne's Wand of Magic Missiles (from Alaric's swap), and Alaric's 5 Potions of Healing and 3 Greater.
-> - **Wayne has Boulder**, his own familiar, and can cast at least an illusion cantrip.
+> - **New gear:** Thimble's mithral chain shirt, Aalyn's Rhythm-Maker's Drum, Alaric's +1 Arcane Grimoire (*Flaming Sphere* to copy), Alaric and Wayne's wand swap (both wands stay in the party), and Alaric's 5 Potions of Healing and 3 Greater.
+> - **Wayne has Magic Initiate (Wizard)**: *Minor Illusion* and *Find Familiar*. His familiar **Boulder** is a living demiplane, like Rec.
 > - **Everyone has heroic inspiration.**
 > - Bog: right testicle scorched; a possible salamander pregnancy to roll for later. Char's husband holds a grudge.
 > - The rupees are mostly spent: Thimble gave away 20,000 to the family, and Alaric spent the rest on potions.
@@ -974,11 +976,13 @@ The ratio the party locked decides how the forge works, every time, until someon
 - [ ] Vault finds and who got what
 - [ ] Whether the hearth-room circle was copied
 
-- [x] Aalyn's memory: the backyard concert (Performance 25), his mother's seed advice, meeting the silver-haired girl. The promise beat was not played.
+- [x] Aalyn's memory: the backyard concert (Performance 25), his mother's seed advice, meeting the silver-haired girl (confirmed: Sumina). The promise beat was not played.
 - [x] Shopping: only Char's shop. Thimble's mithral chain shirt and Aalyn's drum rung up free; Alaric's grimoire; Alaric bought 5 healing and 3 greater healing potions; Thimble gave 20,000 rupees to Char's family. Bog slept with Char.
 - [ ] Sir Scorch and Pip's pebble: not played.
 - [ ] Bog's possible salamander pregnancy: roll later.
 - [x] Everyone gets heroic inspiration from the group pose.
-- [x] Wayne summoned his familiar, Boulder.
+- [x] Wayne summoned his familiar, Boulder (Magic Initiate, Wizard). Boulder is a living demiplane, like Rec.
+- [x] Aalyn cast *Dissonant Whispers* on Char's husband.
+- [ ] Idea: art of the Off-Branded Misfits' group pose with the salamander fireworks, maybe framed.
 - [ ] Atul's account of the prophecy of the Second Sundering: Session 57 opens on it.
 - [ ] Sections 2 to 8 (the lava floor) carry over to Session 57.

@@ -17,7 +17,8 @@ Undecided lore and loose ends. Check items off as they get settled, and move the
 
 - [ ] **Session 57 opens on Atul's prophecy of the Second Sundering** (Session 56). Then the vault at the bottom of Durnhollow with his queen's research.
 - [ ] Sabin, the red dragonborn who visits Char's family in the salamander city; Bog's possible child with Char (Session 56).
-- [ ] The rest of Aalyn's memory: the girl's name and the promise (Session 56 played only the meeting).
+- [ ] The rest of Aalyn's memory: the promise (Session 56 played only the meeting). The girl is Sumina, though she wasn't named at the table.
+- [ ] Idea: art of the Off-Branded Misfits' group pose with the salamander fireworks, maybe framed (Session 56). Handle outside the recap chat.
 
 ## Cosmology and History
 - [x] Which Godhand rose at the Second, Third, and Fourth [[Moon Darkenings]]: Baphomet, Malcanthet, Orcus, about 1,000 years apart.

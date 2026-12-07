@@ -352,8 +352,8 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - 27,000 salamander rupees. A river dog gave him the worst IBS in the land (6 damage).
 - **Session 56, Put It on the Grill.**
   - **Cold open:** in the bowstring's cold fragments, a memory at six. A backyard concert on the farm for chickens, a goat, two barn cats and Buttercup the cow (Performance 25), on a cheap banjo-lute his mother had made in town. His mother: "Oh, my little star." On the walk to town, she told him a song isn't about pageantry: it comes from the chest, "like a seed." He worried the other kids were further along in magic, and music was all he had.
-  - In town (Perception 17), a girl with lavender eyes and moon-silver hair hid behind her mother: "I like your singing. We're going to be friends now." She took his hand to show him a frog.
-  - At Char's: found a Rhythm-Maker's Drum. Cast *Friends* on Char's husband ("my friend really wants to..."); it failed. Disguised himself as Char (Deception 21) and rang up the mithral shirt and his drum for free.
+  - In town (Perception 17), a girl with lavender eyes and moon-silver hair (Sumina, unnamed at the table) hid behind her mother: "I like your singing. We're going to be friends now." She took his hand to show him a frog.
+  - At Char's: found a Rhythm-Maker's Drum. Cast *Friends* on Char's husband ("my friend really wants to..."); it failed. Cast *Dissonant Whispers* on him in the brawl. Disguised himself as Char (Deception 21) and rang up the mithral shirt and his drum for free.
   - Asked the kings and sages about Lolth's weave. Atul took him aside: his drow queen was corrupted by a whispering gemstone, and a vault at the bottom of Durnhollow holds her research. Told Atul about Oakhollow and the Godhand. Persuasion 21.
 
 > [!info] DM Note

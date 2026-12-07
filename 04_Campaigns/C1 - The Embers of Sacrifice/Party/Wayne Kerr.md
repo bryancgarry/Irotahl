@@ -169,6 +169,7 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
 
 ## Companions
 - **Pebbles.** His pet stone goose-dragon. He got the egg from a goose, and the egg was hit by the [[Lithoweaves|lithoweave]]'s magic at the Godspire ruins outside Oakhollow. It hatched, and Pebbles has been with him since.
+- **Boulder.** His familiar, from *Find Familiar* (Magic Initiate, Wizard, Session 56). A living demiplane, like Rec.
 - **Vestige of Nerevath.** Summoned once per day by his tattoo. Nerevath was once **Salvatore Pearcetti**, a pear merchant of Oakhollow, turned into a goose by Thimble's wild magic and then into a great dragon-like creature by the lithoweave.
 
 ## Notable Items
@@ -329,8 +330,8 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - 27,000 salamander rupees.
 - **Session 56, Put It on the Grill.**
   - Spotted that Char's kids look like Bog. Paid a stack of rupees for the shop repairs.
-  - Fired the Wand of Magic Missiles through the shop window, grazing Old Ash Tongue. Alaric had swapped wands; the Wand of Magic Missiles is his now.
-  - On the ferry, **cast his first illusion** and **summoned a familiar with Alaric's ritual: Boulder**, now Thimble's hoverboard.
+  - Fired the Wand of Magic Missiles through the shop window, grazing Old Ash Tongue. Alaric had swapped wands with him; both wands stay in the party.
+  - Took **Magic Initiate (Wizard)** at level 8. On the ferry, **cast his first illusion** (*Minor Illusion*) and **summoned a familiar** (*Find Familiar*) with Alaric's ritual: **Boulder**, a living demiplane like Rec, now Thimble's hoverboard.
   - Told Atul he's "kind of the bridge king now." Persuasion 13.
 
 > [!info] DM Note
