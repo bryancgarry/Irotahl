@@ -193,6 +193,11 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
 - **Session 48, Magic Mushroom Fun Pt. 2.** Rolled the Omnishroom again: **it opened a portal to the Feywild.** Knows the Feywild from his family's lessons; "do not agree to anything." *Dispel Magic* on Thimble to break the nymphs' pull.
 - **Session 49, The Rock God.** Hasted Wayne and hid on his chest as a rock. **Gave the Rock God his voice** (natural 20). Pitched selling the refinery's silver through Bifflefapple. Read the channeling chamber: a block of silver, the top of a bigger chamber.
 - **Session 50, Into the Inferno.** Birthday heroic inspiration (shares a birthday with Bog). Threw Wayne the rope on the lava luge. Read the market (27): Durnhollow's silver market and an early merchants' alliance symbol. Read the fire chamber's instructions and ran its ring puzzle.
+- **Session 51, The Soulvite Forge.**
+  - **Cold open:** as a small boy under Fenril's cloak, a book of elven warriors with chromatic blades, cut from a stone that held every color, deep in "the mountain that rises to the heavens." Fenril: "Someday, brother, we're going to go find that mountain." The dap's thunderclap shook him out.
+  - Investigation 26: the lower channeling chamber's book is a dwarven runic dictionary. History 26: shut the chamber down. **Cast *Dispel Magic* on Thimble's stray wild magic, and the rock absorbed the spell.**
+  - Natural 1s at the Soulvite Forge, overwhelmed. Arcana 20: one use left in it, and it needs the elemental cores; **he holds two of four.** Insight 22 on Old Ash Tongue; his Deception failed.
+  - Ritual-cast *Leomund's Tiny Hut* for the long rest and read the Tome of Understanding for four hours. **Cooled his silver egg with *Shape Water* ice**; it was suffering in the heat.
 - **Hollowmere.** *(To fill in from earlier sessions.)*
 - **Session 53, What Is Left of You.**
   - Revealed his own path through the mindscape on a 28 and finished second, then guided Bog home with nothing but gestures.

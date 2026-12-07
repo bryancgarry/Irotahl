@@ -36,3 +36,4 @@ LIST FROM [[]] AND "04_Campaigns" SORT file.name ASC
 
 ## Played
 - In [[Session 36 - The Summit]] (flashback) he brought young Alaric to the gold dragon Aurixia on the House Fenwyn sky terrace. "Brilliance without purpose is just potential."
+- In [[Session 51 - The Soulvite Forge|Session 51]] (flashback) he read to young Alaric under his cloak: elven warriors with chromatic blades, created by the elves, not forged; the originals cut from a stone that held every color deep inside "the mountain that rises to the heavens." "Someday, brother, we're going to go find that mountain."

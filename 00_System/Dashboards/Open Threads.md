@@ -223,14 +223,20 @@ Undecided lore and loose ends. Check items off as they get settled, and move the
 - [x] Aalyn above the lava lake, and the chest (Session 49). A rapier mold (Session 50).
 - [ ] The rapier casting mold (Session 50).
 - [ ] The sealed keycard door at the top of the market's spiral stair (Session 50).
-- [ ] The black rocks blocking the path, and explosives (Session 50).
-- [ ] Bog's power station (Session 50).
+- [x] The black rocks blocking the path, and explosives (Session 50). Old Ash Tongue blew them open; the Soulvite Forge lay behind (Session 51).
+- [ ] Bog's power station (Session 50): floating girder platforms around a heat conduit, likely the fire warden's arena (Session 51).
 - [ ] The early merchants' alliance symbol in the market (Session 50).
 - [ ] Vistro and the Danglesworths: why he was banished (Session 50).
 - [ ] Vistro's task: the tome back to the temple, then his sages' "ritual," which he's lying about (Session 50.5).
-- [ ] The Mind Medallion: "bring it to the temple" (Session 50.5).
+- [x] The Mind Medallion: "bring it to the temple" (Session 50.5). It slotted into King Atul's crown and woke him (Session 51).
 - [ ] Old Ash Tongue, now traveling with the party (Session 50.5).
 - [ ] The combined Vistro and Nerevath summon (Session 50.5).
+- [ ] The Soulvite Forge: one use left, three ring devices missing their cores; Alaric holds two of four (Session 51).
+- [ ] The lower channeling chamber, now holding *Dispel Magic* (Session 51).
+- [ ] Aalyn's enhanced greataxe needs an item card: an enhanced battleaxe that is also a spellcasting focus (Session 51).
+- [ ] Fenril's "mountain that rises to the heavens" and the elves' chromatic blades (Session 51).
+- [ ] Pebbles is a day or two of training from flight (Session 51).
+- [ ] Alaric's silver egg suffers in heat; kept in *Shape Water* ice (Session 51).
 
 ## Setting
 - [ ] Hollowmere's and Vermillion Bay's exact place on the map.
