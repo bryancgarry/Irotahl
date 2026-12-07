@@ -121,3 +121,8 @@ Bogtrotter is the only member of the party **not** branded. The Reliquary's bran
   - Punched out the wall Thimble cracked (28 to hit), opening the way out of the spire.
   - Remembers none of the Godhand or Tiberius. "What the hell's a demon?" Wants beer.
   - 27,000 salamander rupees. A river dog: 9 temp HP.
+- **Session 56, Put It on the Grill.**
+  - Gave all his salamander rupees to Thimble.
+  - Flirted with Char and went into the back room with her (Stealth 21, natural 20 Con save through her fiery climax). Didn't pull out; a possible pregnancy to roll for later. She gave him her name and address.
+  - Fought her husband: grappled him, took *Burning Hands* to the groin (Evasion halved it; **his right testicle is scorched black**), was thrown into a shelf, then knocked him out on a natural 20.
+  - The kids think he might be "Uncle Sabin," a red dragonborn who visits.

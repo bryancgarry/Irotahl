@@ -327,6 +327,11 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - Perception 16 spotted Atul gliding down. Tripped on his new heart; Atul hauled him up.
   - "I'm going to fill myself up to be a full vessel." "I kind of put my trust in Thimble."
   - 27,000 salamander rupees.
+- **Session 56, Put It on the Grill.**
+  - Spotted that Char's kids look like Bog. Paid a stack of rupees for the shop repairs.
+  - Fired the Wand of Magic Missiles through the shop window, grazing Old Ash Tongue. Alaric had swapped wands; the Wand of Magic Missiles is his now.
+  - On the ferry, **cast his first illusion** and **summoned a familiar with Alaric's ritual: Boulder**, now Thimble's hoverboard.
+  - Told Atul he's "kind of the bridge king now." Persuasion 13.
 
 > [!info] DM Note
 > Attunement is full (Cloak of Protection, Blowgun of Warning, Silver Wings of Nerevath). Decide what the Shell displaces, since it attunes itself.

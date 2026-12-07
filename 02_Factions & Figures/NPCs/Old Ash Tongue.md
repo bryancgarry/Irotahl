@@ -21,3 +21,4 @@ tags: [npc]
   - Blew up his own cell with a hidden stick of dynamite, posed as a guard to walk them across the bridge, and led them to the trial by combat.
   - Bit the head off a newt warrior (natural 20) and stuck a second stick of dynamite on the king's champion. Tagged Wayne in for the kill.
 - **[[Session 55 - A Visit from The Abyss|Session 55]].** Waited outside the Reliquary, set dynamite off around the collapsing tower, and had the lava canoe ready at the bridge, herding everyone in ("You, little pretty boy, get in here").
+- **[[Session 56 - Put It on the Grill|Session 56]].** Led the party to Char's Family Deals and Discounts ("Put it on the grill"), waited outside for a pack of Hot Ones, got grazed by Wayne's magic missile, and warned them to leave: "That dude holds a grudge."

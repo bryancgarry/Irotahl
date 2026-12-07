@@ -150,3 +150,8 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - The Tome of Malcanthet has changed since meeting her: pages shifted, words and symbols different. Nothing on Lolth's weave.
   - "If we want to take over the world, we want to take over the world."
   - 27,000 salamander rupees. A river dog: 6 temp HP.
+- **Session 56, Put It on the Grill.**
+  - Announced the rupees were worth about twenty bucks. Got Bog's rupees too.
+  - Found a gnome-sized **mithral chain shirt** and got it free (Aalyn's disguise). Gave Char's three kids 5,000 rupees each and the frozen husband 5,000 "for your troubles."
+  - Spotted Char turning the family portrait face down. Ran back for Old Ash Tongue's Hot Ones.
+  - History 26 on Atul: dwarves mostly live up north now; Atul knows raw elemental arcana, within limits. Bent luck to fix Wayne's foot in the group pose. Rode Boulder like a hoverboard.

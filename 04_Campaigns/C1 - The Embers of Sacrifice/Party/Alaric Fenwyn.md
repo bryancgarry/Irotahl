@@ -213,6 +213,11 @@ Branded at [[Oakhollow]] along with everyone in the party except [[Bogtrotter]].
   - History 23: the Reliquary's collapse matched the Godspire's in the Tall Oak Forest. History 15: Lolth's "weave" likely means arcane power tied to her.
   - Felt Wayne's new heartbeat. "Why are these the beings you put your trust in?"
   - 27,000 salamander rupees.
+- **Session 56, Put It on the Grill.**
+  - At Char's (Investigation 26, with Rec): scrolls, potions, a Hat of Disguise, a +1 Wand of the War Mage, a Wand of Web. Took the **+1 Arcane Grimoire**; Investigation 22 found *Flaming Sphere* sketched inside, ready to copy.
+  - Cast *Hold Person* on Char's husband. Told Char to explain the truth to her kids.
+  - Swapped wands with Wayne: Wayne has the Wand of Magic Missiles. Bought every healing potion: **5 Potions of Healing and 3 of Greater Healing**.
+  - On the ferry, taught Wayne magic: Wayne cast an illusion, and Alaric walked him through the *Find Familiar* ritual. Warned him never to mix wizard magic with Thimble's Tome.
 
 > [!info] DM Note
 > Open: Fenril's story, whether Alaric knows the egg is Vaelindra's, and how the Soulvite shards came to him.

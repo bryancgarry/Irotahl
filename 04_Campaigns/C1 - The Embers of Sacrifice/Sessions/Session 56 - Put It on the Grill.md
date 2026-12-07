@@ -3,12 +3,13 @@ type: session
 campaign: C1
 session: 56
 date:
+video: "https://www.youtube.com/watch?v=v4lzavTHh_8"
 arc: "[[The Hollowmere Arc]]"
-status: prep
+status: Done
 tags:
   - session
 ---
-# Session 56
+# Session 56: Put It on the Grill
 
 **Party:** Level 8 ([[Aalyn Ravaceran|Aalyn]], [[Alaric Fenwyn|Alaric]], [[Bogtrotter]], [[Thimblewick Danglesworth|Thimble]], [[Wayne Kerr|Wayne]])
 **Ref:** [[Session 55 - A Visit from The Abyss]], [[Lolth]], [[Vistro IV]], [[King Atul Stonemarch]], [[Durnhollow]], [[Soulvite]], [[Old Ash Tongue]]
@@ -26,6 +27,96 @@ tags:
 > - **No long rests** expected for the rest of the underground adventure.
 > - Keys in hand: **bronze** and **silver**. The **gold key** is in the Silver Foundry. Shards in hand: **air** and **water**.
 > - Vashara hasn't appeared since the Reliquary.
+
+---
+
+> [!important] Played: "Put it on the grill" (Episode 56)
+> [Watch on YouTube](https://www.youtube.com/watch?v=v4lzavTHh_8). The cold open was Aalyn's memory: a backyard concert for the farm animals, his mother's advice on the walk into town, and the first time he met a silver-haired, lavender-eyed girl, who decided they were friends. In the salamander city, Old Ash Tongue took the party to **Char's Family Deals and Discounts**, where the shopping turned into a farce. Bog slept with Char in the back room, Aalyn disguised himself as Char and rang everything up as free, and Bog fought Char's husband and beat him unconscious. The party left with a mithral chain shirt, a drum, a grimoire and every healing potion in the shop. At the docks, Vistro sent the party off as heroes ("the Off-Branded Misfits"), and on the ferry Wayne summoned his own familiar, Boulder. King Atul told Aalyn about his queen's corruption and the vault that holds her research. The session ended as they reached Durnhollow's shore, with Atul asking: **"You have not heard the prophecy of the Second Sundering?"** The memory's promise beat, Pip's lost toy, and sections 2 to 8 (the lava floor) were not played. Where the table differs from this plan, the table wins.
+
+## What Happened at the Table
+
+**The DM's recap**
+- At the end of Session 55, Malcanthet cut off her own hand inside Wayne's chest, and that hand is **now petrified inside his body**. The DM has already given Wayne the new addition to his character sheet.
+- The DM described Lolth's noose as being around Aalyn's throat.
+
+**Cold open: the first song** *(Aalyn)*
+- At the revelry, the shattered golden bowstring lay in Aalyn's hand, cold even in the salamander city's heat. In a fragment he saw his own face at six years old.
+- A summer morning on the farm, fresh hay cut. An overturned water bucket for a stage and three chickens for an audience. His instrument was a makeshift banjo-lute that his mother had commissioned in town, out of tune and made of the worst materials. He plucked the melody that's always in his head, the one he grew up hearing.
+- **Performance 25.** The animals gathered: a goat (Turnip), two barn cats, and Buttercup the cow, all the way in from the pasture. He drummed on the bucket and wove the animals' noises and the wind through the barns into one song.
+- His mother leaned out of the kitchen window: "Oh, my little star. Look at you." Had he rolled in the pig pen? Wash your face, find both shoes, they're going to town. She dangled the missing boot out the window.
+- His mother is friends with every neighbor, and the local gossip.
+- **The walk:** Aalyn strutted, chest out. She pressed his tummy: "Someone's getting a little big for his boots. Remember, you need to breathe. Ebb and flow... It's not all about the pageantry." Aalyn: "I wish people liked my music as much as animals do." She: "I love your songs, my little star." It doesn't come from your head, it comes from your chest: "It's like a seed. You plant it deep, and it grows up and out, and then everybody can appreciate its beauty."
+- Aalyn's player: young Aalyn worried the other kids were smarter and further along in their magic, and music was all he had, which nobody back home saw as worth much. His mother's words helped him relax.
+- **Perception 17:** at a fruit stall, a woman with a woven basket, and hiding behind her a young girl with **light lavender eyes and hair silky as the moon, silver**. His heart skipped and he coughed. Her mother nudged her forward.
+- She: "I like your singing. My mom says your mom says you sing to animals." He: they're the only ones who really listen, them and his mom. She: "**We're going to be friends now.**" She grabbed his hand: "Come on. I have a frog I want to show you." The two mothers nodded to each other.
+- The memory ended there, a happy one surfacing at a moment when things seemed shattered. *(Her name wasn't said, and the promise beat from the plan wasn't played.)*
+
+**Shopping in the salamander city**
+- Thimble announced the 27,000 rupees were worth about twenty bucks. **Bog gave all his rupees to Thimble.**
+- **Old Ash Tongue** led the way to "**Char's Family Deals and Discounts**," the only real magic shop in the city (a mid-tier curio shop: groceries to "the good stuff"). He waited outside and asked for a pack of "the hot ones." His motto: "**Put it on the grill.**"
+- Inside: three salamander kids playing tag, **Pyro, Sparky, and Pip**, and their mother **Char** yelling at them to let the customers in.
+- **Finds (Investigation):**
+  - Aalyn: a **Rhythm-Maker's Drum**, which reminded him of his old bucket.
+  - Alaric (26, with Rec): scrolls behind glass (common 1st and 2nd level; Fireball always in stock; 4th and 5th level by request only), potions, a Hat of Disguise, a **+1 Wand of the War Mage**, a Wand of Web, and a **+1 Arcane Grimoire**.
+  - Thimble: no belts (salamanders don't wear pants), but a **mithral chain shirt** on a mannequin under a spotlight, gnome-sized, salvaged from the dwarves.
+- **Bog and Char:** Bog sidled up to the counter while she was bent over boxes. Persuasion with advantage (double 5s). She was flustered. Her husband came in with crates; they own the shop together, but "him and his brother think they run the place." **Thimble's Perception:** Char laid the family portrait face down.
+- **Aalyn** told the husband, "My friend really wants to [sleep with] your wife," and cast *Friends*. The husband saved. He shoved Aalyn off and went for Bog. **Alaric cast *Hold Person*** and he failed the save. Bog whispered "shut your mouth" (Intimidation 7) and went behind the counter.
+- Char confided to Bog (Insight 6): her husband doesn't think the kids are his. She took Bog into the back room.
+- The middle kid put on spectacles and tried to work out the shirt's price ("carry the ones..."). The kids asked when **Uncle Sabin** came home, pointing at Bog.
+- **Aalyn disguised himself as Char** behind the counter, turned the frozen husband to face them, and declared the shirt free (Deception 21). The oldest kid rang it up. Aalyn *Message*d Thimble to add his drum, and anything anyone else wanted.
+- Thimble gave the kids **5,000 rupees each** and tucked **5,000** into the frozen husband's pocket "for your troubles."
+- **The back room:** Stealth 21, Performance 10, and a **natural 20 Constitution save** when Char's climax erupted in salamander flame, which rolled out through the shop as smoke. Bog didn't pull out. **A possible pregnancy will be rolled for later.** Char gave Bog her name and address to call on her.
+- Aalyn ran out ("I gotta pee") and walked back in as himself. Alaric took the grimoire.
+- *Hold Person* broke as Bog walked out, still exposed. The husband: "Did you [sleep with] my wife?" Bog: "Are you blind?" The husband: "You're dead dragon meat."
+- **The fight:** the husband swung, slipped and fell prone. Bog grappled him (29). The husband grabbed Bog and cast *Burning Hands* from a piece of jewelry. Bog failed the Dex save, but Evasion halved it: **his right testicle is scorched black**. The husband elbowed Bog (2 damage) and broke the grapple, throwing Bog into a shelf of bottles.
+- Wayne (Perception): the kids do kind of look like Bog. The middle kid: "I always thought we looked more like Uncle Sabin." **Char:** "This ain't my first rodeo." Sabin is her husband's supposed "brother," who isn't a salamander: **a red dragonborn who visits from time to time**. He and Bog are the only dragonborn she's ever seen. Alaric told her to explain it to the kids before it messes them up.
+- Wayne put a stack of rupees on the counter for repairs. Someone cast *Dissonant Whispers* during the brawl.
+- **The wands:** Wayne fired *Magic Missile* from a wand through the shop window, grazing Old Ash Tongue outside. Alaric had swapped wands: Wayne ends up with the **Wand of Magic Missiles**, and Alaric keeps the other.
+- **Alaric bought every healing potion** with the leftover rupees: **5 Potions of Healing and 3 of Greater Healing**.
+- **Bog's natural 20:** he finished the husband off by violating him in front of his wife and kids, knocking him unconscious, and left with a kiss on the cheek. Char: "Pleasure doing business with you boys. Come back again sometime."
+- Thimble ran back for Old Ash Tongue's Hot Ones and tossed one gold coin behind him. Ash Tongue: "Y'all crazier than me... You guys got to get out of here, 'cause that dude holds a grudge."
+- **Alaric's grimoire** (Investigation 22): sketches of *Flaming Sphere* to copy into his spellbook.
+
+**The send-off**
+- At the docks, Atul and Vistro had finished their talk and the royal ferry was ready.
+- **Aalyn asked the kings and the sages** about a magical weave, thread, or web, with an energy like the Reliquary's, somewhere in Hollowmere. A lady fire sage (Lady Salazar) had heard nothing, and pointed to Atul.
+- **Atul:** "Lad, we have need of conversation... I did not realize the extent to which you have already been groomed, chosen." He'll talk on the way back.
+- **Vistro:** farewell to the champions, who will always be welcome as heroes of the city. He asked their name for the legend: **"the Off-Branded Misfits."** A group Performance check, with Thimble bending luck to fix Wayne's foot, landed the pose with salamander fireworks behind them. **Everyone gets heroic inspiration.**
+- **Thimble's History 26 on Atul:** most dwarves today live in an enclosed land up north, so dwarven cities under Midland are odd. Dwarven kings aren't wizards, but they know materials and how magic can be imbued in them. Atul knows raw elemental arcane energy, up to a point, and had to outsource beyond it.
+
+**The ferry**
+- Alaric explained the wand swap to Wayne with *Minor Illusion*, and **Wayne cast an illusion himself**. Alaric was elated: "I have to tell Professor Bifflefapple." Wayne tried a fireball with hand signs; nothing.
+- Alaric showed Wayne the *Find Familiar* ritual with his own candles, and **Wayne summoned a familiar**, thick and rock-like, and named it **Boulder**. Boulder became Thimble's hoverboard. Alaric warned him not to combine wizard magic with Thimble's Tome: "the worst thing you could imagine would probably happen."
+- Alaric felt for evil magic around the party. Thimble: "I'm only slightly evil. I just do what's fun."
+
+**Atul and Aalyn** *(quietly, while the others played)*
+- Atul doesn't know the thread, but he knows where to look. **His queen was of drow origin and vital to the project here. A vault at the bottom of Durnhollow holds the records of her study.**
+- "She was corrupted. I assume she was lost in a process similar to what I see unfolding before my eyes with you, gentlemen. I do not wish to see you walk down that same path." He'll point them in the direction they need to go.
+- Malcanthet got hold of her. His foremen found the temple in a dig, which began the dialogue between Durnhollow and the salamanders, who asked the dwarves' help ridding it. His queen had an affinity for the place, and came back changed, slowly, after **a gemstone she brought back from her first venture whispered dark evils and sweet nothings to her**.
+- The party told him about the Oakhollow wedding (the baron's necklace, the pocket dimension, the demon wife under the castle), Malcanthet, Lolth, the Godhand, and watching the Bridge King ascend. Wayne: "I'm kind of the bridge king now."
+- **Atul: "In my time there were three of the Godhand."** His research with his queen found a potential rising of a fourth in their time, and Durnhollow's works were the dwarves preparing for **the fourth ascension**. "It's coming sooner than I thought."
+- What's coming? Persuasion: Aalyn 21, Wayne 13.
+- As they sailed onto Durnhollow's shore: **"You have not heard the prophecy of the Second Sundering?"** End of session, a little early.
+
+> [!secret] New lore improvised at the table
+> revealed:: true
+> - **Malcanthet's severed hand is petrified inside Wayne's chest.**
+> - Aalyn's childhood instrument was a cheap banjo-lute from town. The melody in his head is one he grew up hearing.
+> - **Sabin**, a red dragonborn, visits Char's family now and then; the kids may be his. A dragonborn in the salamander city.
+> - Char's husband carries jewelry that stores *Burning Hands*.
+> - Dwarves today live mostly in an enclosed land in the north of Midland.
+> - Atul's queen was of drow origin; a pale gemstone from her first visit to the temple corrupted her. A vault at the bottom of Durnhollow holds her research.
+> - **In Atul's time there were three Godhand**, and Durnhollow's research was preparing for a fourth ascension. He knows a prophecy of the Second Sundering.
+
+> [!warning] Changes that affect Session 57
+> - **Session 57 opens on Atul's answer:** the prophecy of the Second Sundering, on Durnhollow's shore.
+> - **Atul is with the party** and will point them to the vault with his queen's research.
+> - **New gear:** Thimble's mithral chain shirt, Aalyn's Rhythm-Maker's Drum, Alaric's +1 Arcane Grimoire (*Flaming Sphere* to copy), Wayne's Wand of Magic Missiles (from Alaric's swap), and Alaric's 5 Potions of Healing and 3 Greater.
+> - **Wayne has Boulder**, his own familiar, and can cast at least an illusion cantrip.
+> - **Everyone has heroic inspiration.**
+> - Bog: right testicle scorched; a possible salamander pregnancy to roll for later. Char's husband holds a grudge.
+> - The rupees are mostly spent: Thimble gave away 20,000 to the family, and Alaric spent the rest on potions.
+> - Not played: the memory's promise beat, Pip's lost toy, the other shops (Arose's, the Crucible), and the whole lava floor (sections 2 to 8).
 
 ---
 
@@ -882,3 +973,12 @@ The ratio the party locked decides how the forge works, every time, until someon
 - [ ] Forge: how it ran, the ratio, any orb cracks, what was crafted
 - [ ] Vault finds and who got what
 - [ ] Whether the hearth-room circle was copied
+
+- [x] Aalyn's memory: the backyard concert (Performance 25), his mother's seed advice, meeting the silver-haired girl. The promise beat was not played.
+- [x] Shopping: only Char's shop. Thimble's mithral chain shirt and Aalyn's drum rung up free; Alaric's grimoire; Alaric bought 5 healing and 3 greater healing potions; Thimble gave 20,000 rupees to Char's family. Bog slept with Char.
+- [ ] Sir Scorch and Pip's pebble: not played.
+- [ ] Bog's possible salamander pregnancy: roll later.
+- [x] Everyone gets heroic inspiration from the group pose.
+- [x] Wayne summoned his familiar, Boulder.
+- [ ] Atul's account of the prophecy of the Second Sundering: Session 57 opens on it.
+- [ ] Sections 2 to 8 (the lava floor) carry over to Session 57.
