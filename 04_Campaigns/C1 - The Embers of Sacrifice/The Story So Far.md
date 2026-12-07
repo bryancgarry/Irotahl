@@ -1,7 +1,7 @@
 ---
 type: summary
 campaign: C1
-updated: 2026-12-06
+updated: 2026-12-07
 through: "[[Session 56 - Put It on the Grill|Session 56]]"
 tags:
   - summary
@@ -98,5 +98,5 @@ Beneath Hollowmere lies [[Durnhollow]], a ruined dwarven city of silver and Soul
 - The party is back on Durnhollow's shore with **King Atul**, who is about to tell them the prophecy of the Second Sundering and point them to the vault with his queen's research.
 - **Wayne has the Void Heart in his chest** and has started down Malcanthet's road, meaning to fill himself with what he chooses. He now has a familiar, Boulder.
 - **Aalyn's bowstring is broken.** Lolth wants her spindle, and he wants to live.
-- Still waiting: the rest of Durnhollow's lava floor, the vault of four doors and the Soulvite Colossus, the airship part for Bifflefapple, Vashara and the missing patrons, the Temple of 1000 Candles, Luna's fate, Alaric's silver egg, and the Goliath elders' call home.
+- Still waiting: the rest of Durnhollow's lava floor and the Soulvite Forge's last use, the vault of four doors and the Soulvite Colossus, the airship part for Bifflefapple, Vashara and the missing patrons, the Temple of 1000 Candles, Luna's fate, Alaric's silver egg, and the Goliath elders' call home.
 - Ahead, eventually: **Glimmerstone**, Thimble's home city, and the World Games.
