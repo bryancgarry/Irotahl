@@ -20,7 +20,7 @@ tags: [npc, ally]
 
 ## Played
 - In [[Session 38 - Digging For Information]] Wayne found a myth in the Celestial Archives of a hooded, bearded dwarven warrior named Jack with legendary soulvite daggers and a telekinetic link to them.
-- In [[Session 51 - The Soulvite Forge|Session 51]] Wayne named him to the party for the first time: "my master Jack," whose motto was "high risk, high reward." Jack came from a different plane.
+- In [[Session 51 - Time Will Tell|Session 51]] Wayne named him to the party for the first time: "my master Jack," whose motto was "high risk, high reward." Jack came from a different plane.
 
 ## In Wayne's Memory (Session 54)
 When the Remnant's Stilling began to petrify Wayne a second time, this memory pulled him out:

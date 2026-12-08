@@ -4,7 +4,7 @@ aliases: [Mind Medallion]
 base_item: Homebrew
 rarity: rare
 attunement: false
-holder: "[[Thimblewick Danglesworth]]"
+holder: "[[King Atul Stonemarch]]"
 campaigns: [C1]
 tags: [item]
 ---
@@ -12,7 +12,7 @@ tags: [item]
 
 **Re-flavor of:** Homebrew
 **Rarity:** Rare
-**Holder:** [[Thimblewick Danglesworth|Thimble]], since [[Session 45 - Why Is This Here]]
+**Holder:** set in [[King Atul Stonemarch]]'s crown since [[Session 51 - Time Will Tell|Session 51]]. Thimble carried it from [[Session 45 - Why Is This Here]].
 
 ## Flavor
 Made by [[Vashara]]. Wakes [[King Atul Stonemarch]]'s stone body while it rests on his brow. If the party saves Atul in [[Session 55 - A Visit from The Abyss|Session 55]], it comes back nearly spent: one last charge.
@@ -42,4 +42,4 @@ Waking. While the medallion rests against the brow of King Atul Stonemarch's sto
 ## Played
 - Thimble spoke Malcanthet's true name at her statue in Vashara's hidden study in Durnhollow, and its drawer gave him the medallion: radial, with a face at the center. It contains something, like his ring of mind shielding ([[Session 45 - Why Is This Here]]). It hummed back when he tried to reach it ([[Session 46 - A Quick One]]).
 - Surging, trying to pulse out (Wayne, [[Session 50.5 - The Wayne and Thimble Episode|Session 50.5]]). [[Vistro IV]]: it belonged to the dwarven king, and the last time he saw it, his queen was ripping it off his stone body. "Keep it. Bring it to the temple. You will know what to do with it."
-- On the island before the Reliquary ([[Session 51 - The Soulvite Forge|Session 51]]), it hummed near the central statue and **sucked itself into the slot in King Atul's stone crown**, and he woke.
+- On the island before the Reliquary ([[Session 51 - Time Will Tell|Session 51]]), it hummed near the central statue and **sucked itself into the slot in King Atul's stone crown**, and he woke.

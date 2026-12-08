@@ -12,12 +12,12 @@ tags: [npc]
 # King Atul Stonemarch
 
 > [!summary] At a Glance
-> The last king of [[Durnhollow]], husband of [[Vashara]]. His petrified body stands at the center of the Field of Stone outside the Hollow Reliquary, mid-charge toward its doors. The Mind Medallion reanimates him temporarily.
+> The last king of [[Durnhollow]], husband of [[Vashara]]. His petrified body stands at the center of the Field of Stone outside the Hollow Reliquary, mid-charge toward its doors. The Mind Medallion, set in his crown since Session 51, reanimates him temporarily.
 
 ## Played
 - In [[Session 45 - Why Is This Here]] the party found plaques "by order of King Atul Stonemarch, third king of Durnhollow," dated about the year 400, and a pact for his marriage to a drow princess.
 - In [[Session 50.5 - The Wayne and Thimble Episode|Session 50.5]], [[Vistro IV]] called him an old friend: his queen ripped the Mind Medallion off his stone body.
-- In [[Session 51 - The Soulvite Forge|Session 51]] Thimble's Mind Medallion sucked itself into the slot in his stone crown. His eyes lit blue, he stumbled forward into Thimble's arms, asked for his queen, saw his petrified army: "Apologies. My name is King Atul, King of Durnhollow." Vistro's vestige said Atul worked with some of the fire sages and his queen to harness elemental energy against the temple's demon magic.
+- In [[Session 51 - Time Will Tell|Session 51]] Thimble's Mind Medallion sucked itself into the slot in his stone crown. His eyes lit blue, he stumbled forward into Thimble's arms, asked for his queen, saw his petrified army: "Apologies. My name is King Atul, King of Durnhollow." Vistro's vestige said Atul worked with some of the fire sages and his queen to harness elemental energy against the temple's demon magic.
 - In [[Session 55 - A Visit from The Abyss|Session 55]] he survived the Reliquary's fall: caved out the floor with his hammer and glided down on a gargoyle, smashed it on landing ("Not the time"), and hauled Wayne up when he stumbled. Rode out in Old Ash Tongue's canoe. Vistro took a knee before him; the two kings are talking, then Atul rejoins the party.
 - In [[Session 56 - Put It on the Grill|Session 56]] he finished his talk with Vistro and rode the ferry back. "Lad, we have need of conversation... you have already been groomed, chosen." He told Aalyn his drow queen was vital to the project, came back changed from the temple after a gemstone whispered to her, and that **a vault at the bottom of Durnhollow holds her research**. **In his time there were three Godhand**, and Durnhollow was preparing for a fourth ascension. Last line: "You have not heard the prophecy of the Second Sundering?"
 

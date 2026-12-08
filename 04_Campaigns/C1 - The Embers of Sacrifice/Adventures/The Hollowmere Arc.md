@@ -42,7 +42,7 @@ The party's current arc, in the city of mists and the ruins beneath it.
 - [[Session 49 - The Rock God]]
 - [[Session 50 - Into the Inferno]]
 - [[Session 50.5 - The Wayne and Thimble Episode]]
-- [[Session 51 - The Soulvite Forge]]
+- [[Session 51 - Time Will Tell]]
 
 ## The Hollow Reliquary
 - [[Session 52 - The Hollow Reliquary]]

@@ -3,19 +3,19 @@ type: session
 campaign: C1
 session: 51
 date:
-video:
+video: "https://www.youtube.com/watch?v=3mgWGyKBt2E"
 arc: "[[The Hollowmere Arc]]"
 status: Done
 tags:
   - session
 ---
-# Session 51: The Soulvite Forge
+# Session 51: Time Will Tell
 
 **Party:** Level 7 ([[Aalyn Ravaceran|Aalyn]], [[Alaric Fenwyn|Alaric]], [[Bogtrotter]], [[Thimblewick Danglesworth|Thimble]], [[Wayne Kerr|Wayne]])
 **Ref:** [[Session 50.5 - The Wayne and Thimble Episode]], [[Durnhollow]], [[Soulvite]], [[Old Ash Tongue]], [[Vistro IV]], [[The Fire Sages of Vistro]], [[King Atul Stonemarch]], [[The Mind Medallion]], [[Fenril Fenwyn]], [[Myra]], [[The Hollow Reliquary]]
 
-> [!important] Played: "The Soulvite Forge" (Episode 51)
-> *(Working title. YouTube link to add.)* The cold open was Alaric's memory: as a small boy under his brother Fenril's cloak, reading about elven warriors with chromatic blades cut from a stone that held every color, from "the mountain that rises to the heavens." Back in Durnhollow, Alaric and Aalyn opened the keycard door: the lower half of the channeling chamber, still sparking with Thimble's wild magic. Alaric shut it down and cast *Dispel Magic*, and the rock absorbed the spell. Bog found what looks like the fire warden's arena. Wayne and Thimble returned in golden chariots with Old Ash Tongue, who blew open the black rocks. Behind them lay **the Soulvite Forge**: four elemental tanks, a great anvil and power hammer, and one use left in its charge, but it needs the elemental cores and the party has two of four. Wayne and Thimble summoned vestiges of Vistro and Nerevath to explain their mission. The party took a long rest in the forge, then sailed through the salamander city to cheers. Vistro gave them a fire shield and a proper send-off, the sages parted the barrier, and the boat flew to the island of black glass. Thimble's medallion slotted into the crown of a stone dwarf king, who woke: **"My name is King Atul, King of Durnhollow."**
+> [!important] Played: "Time will tell..." (Episode 51)
+> [Watch on YouTube](https://www.youtube.com/watch?v=3mgWGyKBt2E). The cold open was Alaric's memory: as a small boy under his brother Fenril's cloak, reading about elven warriors with chromatic blades cut from a stone that held every color, from "the mountain that rises to the heavens." Back in Durnhollow, Alaric and Aalyn opened the keycard door: the lower half of the channeling chamber, still sparking with Thimble's wild magic. Alaric shut it down and cast *Dispel Magic*, and the rock absorbed the spell. Bog found what looks like the fire warden's arena. Wayne and Thimble returned in golden chariots with Old Ash Tongue, who blew open the black rocks. Behind them lay **the Soulvite Forge**: four elemental tanks, a great anvil and power hammer, and one use left in its charge, but it needs the elemental cores and the party has two of four. Wayne and Thimble summoned vestiges of Vistro and Nerevath to explain their mission. The party took a long rest in the forge, then sailed through the salamander city to cheers. Vistro gave them a fire shield and a proper send-off, the sages parted the barrier, and the boat flew to the island of black glass. Thimble's medallion slotted into the crown of a stone dwarf king, who woke: **"My name is King Atul, King of Durnhollow."**
 
 ## What Happened at the Table
 
@@ -80,7 +80,7 @@ tags:
 - Someone caught him (Perception 16) eyeing spots for explosives. "Guilty as charged. I can't help it, man. That's just who I am." He promised Thimble to suppress his urges for the time being.
 
 **"We have matters we must attend to"**
-- Wayne and Thimble were in a hurry but explained badly: the salamander king (who is "a dog," and threw his trident at Wayne), the temple, the tome, the silver trees from last week being connected to the island, and the demon who called Wayne a hollow vessel.
+- Wayne and Thimble were in a hurry but explained badly (Thimble, gravely: "Time will tell."): the salamander king (who is "a dog," and threw his trident at Wayne), the temple, the tome, the silver trees from last week being connected to the island, and the demon who called Wayne a hollow vessel.
 - **They dapped up.** The same sound wave that broke Alaric's memory hit again, and from their hands spiraled **crimson embers and silver flecks**: **a vestige of King Vistro**, with the star ruby on his chest in a five-pointed flame, and **a vestige of Nerevath**, whose honk shook the room. (The table: Ho-Oh and Lugia.)
 - **Vistro's vestige:** commander of the Salamander Army. For ages they have kept the evil in that temple contained. It's **dedicated to the Godhand member Malcanthet**. His fire sages hold a barrier that takes immense energy and sacrifice. They can't destroy the tome with their magic alone, so he tasked the two to go into the temple and **find a way to rip it from this plane**.
 - He hasn't entered the temple himself: it's not right for one of his lineage, and he has a people to lead. **All five sages have tried to rip it from the material plane and failed**, so they contain it. **The salamanders were slaughtered by the very people who pledged their lives to these temples.** **His great-grandfather was ripped from the plane of fire and brought here with the temple.** Think of it as their penance for carrying the tome and bearing the title of "the arbiter of our own very destruction."
@@ -148,7 +148,7 @@ tags:
 > - The forge and its ratio: Clausius's 3:1 against Vashara's 1:1. See [[Soulvite]] and the Session 56 plan.
 
 > [!warning] Changes that affect Session 52
-> - **King Atul is awake**, with the Mind Medallion in his crown, on the island before the Reliquary's doors.
+> - **King Atul is awake**, with the Mind Medallion in his crown (it stays there), on the island before the Reliquary's doors.
 > - Long rest taken. **Everyone has heroic inspiration** and **5 temporary hit points** from Vistro.
 > - **Old Ash Tongue is with the party.** Myra stayed behind at the market.
 > - Aalyn carries both the rapier and the dagger molds.
@@ -172,4 +172,4 @@ tags:
 - [x] Long rest in the forge. Everyone has heroic inspiration (Aalyn's Musician).
 - [x] King Atul woke on the island.
 - [ ] Make Aalyn's enhanced greataxe item (spellcasting focus).
-- [ ] Add the YouTube link and title.
+- [x] YouTube link and title added.
