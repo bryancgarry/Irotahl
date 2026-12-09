@@ -27,9 +27,9 @@ tags: [faction, villain]
 | Member | Domain | Order of Rebirth | Tome Location |
 | --- | --- | --- | --- |
 | [[Lolth]] | Fate, webs, the fallen Archfey | First | Syfaeril |
-| [[Orcus]] | Death, undeath, dominion | ? | Drak'mor |
-| [[Malcanthet]] | Desire, corruption, flesh | ? | Held by Thimble |
-| [[Baphomet]] | Hunger, transformation, labyrinth | ? | Vyrmor |
+| [[Orcus]] | Death, undeath, dominion | Second | Drak'mor |
+| [[Malcanthet]] | Desire, corruption, flesh | Third | Held by Thimble |
+| [[Baphomet]] | Hunger, transformation, labyrinth | Fourth | Vyrmor |
 | [[Graz'zt]] | Ambition, deception, the ascended | Fifth (last) | Unknown |
 
 ## Apostles and Agents

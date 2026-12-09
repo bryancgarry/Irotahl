@@ -14,9 +14,9 @@ tags: [lore, history]
 5. **[[The Sundering of Planes]].** With the jailers gone, the obyriths invade [[Ysgard]], [[Arborea]], the Beastlands, the material plane, and the [[Elemental Plane of Fire]]. The giants of Ysgard are the heart of the defense. [[Malcanthet]]'s [[The First Hollow Vessel|First Hollow Vessel]] is turned against his own kin, then turns on his makers. The war ends at the site of Glimmerstone, the pathways between the planes are torn apart, and the obyriths seal their souls into the five great [[Embers of Sacrifice|Embers]]. It ends **about 5,000 years ago**.
 6. **The rebirths.** Roughly every 1,000 years an obyrith soul takes flesh again, and the moon darkens. See [[Moon Darkenings]].
    - **First, about 4,000 years ago:** [[Lolth]], about 1,000 years after the Sundering ended.
-   - **Second, about 3,000 years ago:** [[Baphomet]].
+   - **Second, about 3,000 years ago:** [[Orcus]]. The orc tribes of [[Drak'mor]] begin uniting under [[Oughan Gor'Drak]].
    - **Third, about 2,000 years ago:** [[Malcanthet]].
-   - **Fourth, about 1,000 years ago:** [[Orcus]]. [[Durnhollow]] falls not long after, and the Gor'Drak Dominion begins to rise.
+   - **Fourth, about 1,000 years ago:** [[Baphomet]]. [[Durnhollow]]'s Project Soulvite was built to withstand this rebirth and the war expected to follow. [[Tiberius Blackfang]] fought against it. Durnhollow falls not long after.
    - **Fifth, recent:** [[Graz'zt]].
 7. **The present age.** All five of [[The Godhand]] have been reborn. [[The Second Sundering]] is beginning.
 

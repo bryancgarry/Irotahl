@@ -20,7 +20,7 @@ tags: [npc, godhand]
 
 > [!secret] His rebirth
 > revealed:: false
-> Reborn at the Fourth [[Moon Darkenings|Moon Darkening]], about 1,000 years ago. The orc tribes began uniting under [[Oughan Gor'Drak]] soon after, and [[Durnhollow]] fell not long after that. Dark times follow a Darkening.
+> Reborn at the Second [[Moon Darkenings|Moon Darkening]], about 3,000 years ago. The orc tribes began uniting under [[Oughan Gor'Drak]] soon after. Dark times follow a Darkening.
 
 ## Played
 - In [[Session 21 - The Godhand]] he loomed at the back of Graz'zt's domain, knocked Aalyn out with a blood blast, and laughed as he threw blood bursts after the fleeing party.

@@ -20,7 +20,7 @@ tags: [npc, godhand]
 
 > [!secret] His rebirth
 > revealed:: false
-> Reborn at the Second [[Moon Darkenings|Moon Darkening]], about 3,000 years ago.
+> Reborn at the Fourth [[Moon Darkenings|Moon Darkening]], about 1,000 years ago, the fourth of the Godhand. In King Atul's day there were only three (Lolth, Orcus, Malcanthet), and [[Durnhollow]]'s Project Soulvite was built to withstand his coming rebirth. [[Tiberius Blackfang]] fought against it.
 
 ## Played
 - In [[Session 21 - The Godhand]] he landed before Bog, fascinated that Bog is a dragonborn ("I was never able to make one"), with beast-folk statues on his belt. Tiberius cut in shouting his name and clashed with him.

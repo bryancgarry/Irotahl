@@ -27,9 +27,9 @@ Roughly 1,000 years apart. Dark times follow each one.
 | # | Godhand Reborn | When | What followed |
 | --- | --- | --- | --- |
 | First | [[Lolth]] | About 4,000 years ago, about 1,000 years after the Sundering ended | The fall of an Archfey of Arborea, Titania's twin |
-| Second | [[Baphomet]] | About 3,000 years ago | Beast-plagues and the first labyrinth cults |
+| Second | [[Orcus]] | About 3,000 years ago | The orc tribes of [[Drak'mor]] begin uniting under [[Oughan Gor'Drak]] |
 | Third | [[Malcanthet]] | About 2,000 years ago | Her hollowers stir again, and the Rikk Borgar harvest begins |
-| Fourth | [[Orcus]] | About 1,000 years ago | The orc tribes of [[Drak'mor]] begin uniting under [[Oughan Gor'Drak]]. [[Durnhollow]] falls not long after |
+| Fourth | [[Baphomet]] | About 1,000 years ago | Beast-plagues and labyrinth cults. [[Durnhollow]] falls not long after |
 | Fifth | [[Graz'zt]] | Recent | Completed the five seats. [[The Second Sundering]] begins |
 
 > [!info] DM Note

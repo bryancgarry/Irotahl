@@ -26,5 +26,9 @@ Grieving and brief. He does not look at the party. He looks at the doors.
 - First words: "...Vash. Vashara. Don't. Don't touch it, love, don't..."
 - "She was my queen. The cleverest mind in Durnhollow."
 
+> [!secret] Why he built Project Soulvite
+> revealed:: false
+> In his time there were three Godhand (Lolth, Orcus, Malcanthet), and a fourth ascension was coming. Project Soulvite was his answer: first weapons and armor, then the Soulvite Colossus, meant to hold against that ascension and, in time, [[The Second Sundering]]. The fourth was [[Baphomet]]. He does not know [[Tiberius Blackfang]]. The wording of the prophecy is Bryan's to write.
+
 ## His Account
 Vashara with her lamp and notebooks, the pale stone, her bleeding hand at the doors, the charge, the petrification, and his goodbye to his soldiers. He can't enter the Reliquary.

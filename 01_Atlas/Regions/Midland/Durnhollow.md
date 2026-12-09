@@ -21,6 +21,10 @@ Lore is delivered through the journals of chief metallurgist Clausius Clapeyron,
 > revealed:: false
 > Durnhollow's miners broke into the cavern holding [[The Hollow Reliquary]]. Vashara opened its doors with her own blood, learned hollowing from its stone book, and found an [[Embers of Sacrifice|Ember of Sacrifice]] inside, which corrupted her. When Atul led his army across the lava lake to stop her, she petrified them all. She now makes wendigos with a crude imitation of [[Hollowing and Petrification|hollowing]].
 
+> [!secret] Project Soulvite
+> revealed:: false
+> In Atul's day there were three [[The Godhand|Godhand]] (Lolth, Orcus, Malcanthet), and a fourth was coming. Atul began Project Soulvite to withstand that ascension and, eventually, [[The Second Sundering]]. It started with Soulvite weapons and armor and grew into the Soulvite Colossus. The fourth turned out to be [[Baphomet]].
+
 > [!secret] Ambassador Ilyss
 > revealed:: false
 > Ilyss is implied to be complicit in the city's downfall.

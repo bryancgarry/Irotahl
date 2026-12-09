@@ -14,6 +14,10 @@ tags: [npc]
 > [!summary] At a Glance
 > A tabaxi bearing the Brand of Sacrifice, wielding a dragon-scale glaive. He intervened during the Graz'zt ascension scene in [[Oakhollow]].
 
+> [!secret] He fought Baphomet's rebirth
+> revealed:: false
+> About 1,000 years ago, [[Tiberius Blackfang|Tiberius]] fought against [[Baphomet]]'s rebirth at the Fourth [[Moon Darkenings|Moon Darkening]]. That's why the two know each other. The Brand isn't what keeps him alive. Either the curse or his Litho-armor does (undecided). The armor was forged by **Doran**, a dwarven smith of **Hellhammer**, in the northeast of [[Drak'mor]]. He and King Atul never met.
+
 ## Played
 - Sir Romulus Darken's bodyguard (the table rolled him a 15).
 - In [[Session 10 - The Orchid]], Wayne overheard him pressing Silas Holloway about the keep attack coming through the guild's tunnels.

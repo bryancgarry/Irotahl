@@ -21,7 +21,7 @@ Undecided lore and loose ends. Check items off as they get settled, and move the
 - [ ] Idea: art of the Off-Branded Misfits' group pose with the salamander fireworks, maybe framed (Session 56). Handle outside the recap chat.
 
 ## Cosmology and History
-- [x] Which Godhand rose at the Second, Third, and Fourth [[Moon Darkenings]]: Baphomet, Malcanthet, Orcus, about 1,000 years apart.
+- [x] Which Godhand rose at the Second, Third, and Fourth [[Moon Darkenings]]: Orcus, Malcanthet, Baphomet, about 1,000 years apart (reordered Dec 8 so Baphomet is fourth).
 - [ ] How the pathways between the planes were sundered at the end of [[The Sundering of Planes]]. More complicated than one side doing it; needs its own discussion.
 - [ ] Where [[The Time Primordial]] is, and how it relates to the Devourer.
 - [ ] Where the real helm of the Hollow Vessel is. The Remnant wore a calcified copy (Session 54).
